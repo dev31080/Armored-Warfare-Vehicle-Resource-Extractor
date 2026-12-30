@@ -1,0 +1,641 @@
+/* ==========================================================================
+   Armored Warfare 载具资源提取器 · 页面 2（三栏单车提取工作台）与弹层样式
+   Owner : @hydrogen-15 (exclusive)
+   Tokens: 严格引用 tokens.css 设计令牌（最小字号 --fs-xs 12px，禁用 transition: all）
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 左侧栏：三段式防挤压（头部固定 / 中段滚动 / 底部操作舱）
+   -------------------------------------------------------------------------- */
+
+#wb-vehicle-header {
+  gap: var(--sp-2);
+  background-color: var(--bg-surface);
+}
+
+#btn-back-to-list {
+  align-self: flex-start;
+  min-height: 30px;
+  padding: 4px var(--sp-2);
+  font-size: var(--fs-xs);
+}
+
+.wb-vehicle-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+#wb-vehicle-name {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+#wb-vehicle-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+#wb-vehicle-tag {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  align-self: flex-start;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* 中段唯一滚动区控件 */
+.wb-field {
+  gap: 6px;
+}
+
+#settings-dialog .wb-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--sp-2);
+}
+
+#settings-dialog .wb-field-label {
+  grid-column: 1 / -1;
+}
+
+#settings-dialog .text-input {
+  min-width: 0;
+}
+
+#settings-dialog [data-browse] {
+  min-width: 5em;
+}
+
+.wb-field-label {
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.select-input,
+.text-input {
+  transition: border-color 140ms var(--ease-out), background-color 140ms var(--ease-out);
+}
+
+.select-input {
+  cursor: pointer;
+}
+
+.select-input:hover,
+.text-input:hover {
+  border-color: var(--border-strong);
+}
+
+.select-input:focus,
+.text-input:focus {
+  border-color: var(--accent-border);
+  background-color: var(--bg-elevated);
+}
+
+/* 装甲模式保留碰撞体勾选框 */
+#wb-chk-collision-proxies-field {
+  padding: 6px var(--sp-2);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+#wb-chk-collision-proxies-field .check-item {
+  min-height: 28px;
+  padding: 2px 4px;
+}
+
+/* 强制联动警示条（如 Brenus Sentinel -> ERA） */
+.wb-alert-warn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-left: 3px solid var(--accent);
+}
+
+.wb-alert-title {
+  font-weight: 600;
+  color: var(--accent-hover);
+}
+
+/* 模块分类汇总条 */
+.wb-module-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px var(--sp-2);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.wb-module-summary-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+/* 模块明细条目 */
+.wb-module-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 140ms var(--ease-out), background-color 140ms var(--ease-out);
+}
+
+.wb-module-item.is-selected {
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.wb-module-item[data-status="C"] {
+  background-color: rgba(24, 23, 21, 0.85);
+  border-color: var(--border-subtle);
+}
+
+.wb-module-item.is-forced {
+  border-color: var(--status-warn-border);
+  background-color: var(--status-warn-bg);
+}
+
+.wb-module-item.is-excluded {
+  opacity: 0.65;
+}
+
+.wb-module-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.wb-module-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  min-width: 0;
+  min-height: 24px;
+  flex: 1 1 auto;
+  cursor: pointer;
+}
+
+.wb-module-toggle.is-readonly {
+  cursor: default;
+}
+
+.wb-module-toggle input[type="checkbox"],
+.wb-module-toggle input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: var(--accent);
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.wb-module-toggle input:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.wb-module-title {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.35;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.wb-module-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.wb-cls-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.wb-cls-badge--A {
+  background-color: var(--status-ok-bg);
+  border: 1px solid var(--status-ok-border);
+  color: var(--status-ok-fg);
+}
+
+.wb-cls-badge--B {
+  background-color: var(--status-warn-bg);
+  border: 1px solid var(--status-warn-border);
+  color: var(--status-warn-fg);
+}
+
+.wb-cls-badge--C {
+  background-color: var(--status-err-bg);
+  border: 1px solid var(--status-err-border);
+  color: var(--status-err-fg);
+}
+
+.wb-cls-badge--info {
+  background-color: var(--status-info-bg);
+  border: 1px solid var(--status-info-border);
+  color: var(--status-info-fg);
+}
+
+.wb-module-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.wb-module-tag {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.wb-module-note {
+  font-size: var(--fs-xs);
+  line-height: 1.45;
+  white-space: pre-line;
+  color: var(--text-secondary);
+}
+
+.wb-module-note--c {
+  color: var(--status-err-fg);
+}
+
+/* 导出目录摘要块 */
+#wb-export-summary {
+  padding: var(--sp-3);
+  border-radius: var(--radius-md);
+  background-color: rgba(17, 17, 16, 0.45);
+  border: 1px solid var(--border-subtle);
+}
+
+#btn-wb-change-dir {
+  min-height: 26px;
+  padding: 2px var(--sp-2);
+  font-size: var(--fs-xs);
+}
+
+/* --------------------------------------------------------------------------
+   2. 底部吸底操作舱：进度、计时、日志抽屉与「提取整车」CTA
+   -------------------------------------------------------------------------- */
+
+#wb-action-dock {
+  box-shadow: 0 -6px 18px -6px rgba(0, 0, 0, 0.24);
+}
+
+#wb-progress-box {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#wb-progress-box.is-done {
+  border-color: var(--status-ok-border);
+  background-color: rgba(16, 185, 129, 0.08);
+}
+
+#wb-progress-box.is-done .wb-progress-fill {
+  background-color: var(--status-ok-fg);
+}
+
+#wb-progress-box.is-error {
+  border-color: var(--status-err-border);
+  background-color: rgba(239, 68, 68, 0.08);
+}
+
+#wb-progress-box.is-error .wb-progress-fill {
+  background-color: var(--status-err-fg);
+}
+
+#wb-progress-stage {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+#wb-elapsed-time {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.wb-progress-actions {
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+#btn-cancel-extract,
+#btn-open-export-dir,
+#btn-toggle-logs {
+  min-height: 28px;
+  padding: 4px var(--sp-2);
+  font-size: var(--fs-xs);
+}
+
+#btn-toggle-logs {
+  justify-content: space-between;
+  width: 100%;
+}
+
+#btn-extract-vehicle:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* --------------------------------------------------------------------------
+   3. 中间栏：Three.js 3D 预览视口与悬浮工具带
+   -------------------------------------------------------------------------- */
+
+#wb-center-viewport {
+  background: radial-gradient(circle at 50% 45%, #1d1c1a 0%, var(--bg-canvas) 72%);
+  overflow: hidden;
+}
+
+#wb-viewport-toolbar {
+  padding: 6px var(--sp-2);
+  border-radius: var(--radius-md);
+  background-color: rgba(26, 25, 24, 0.86);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(8px);
+}
+
+#wb-preview-badge {
+  max-width: 55%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.vp-btn-group .btn {
+  min-height: 28px;
+  padding: 4px 10px;
+  font-size: var(--fs-xs);
+}
+
+.vp-btn-group .btn[aria-pressed="true"] {
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-hover);
+  font-weight: 600;
+}
+
+#wb-viewport-overlay {
+  padding: var(--sp-5);
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+#wb-viewport-overlay[data-state="loading"] #wb-viewport-status::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 auto var(--sp-3);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border-strong);
+  border-top-color: var(--accent);
+  animation: wb-spin 800ms linear infinite;
+}
+
+#wb-viewport-overlay[data-state="error"] #wb-viewport-status {
+  color: var(--status-err-fg);
+  max-width: 440px;
+  line-height: 1.5;
+}
+
+@keyframes wb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. 右侧栏：专属涂装版本选择与替换详情
+   -------------------------------------------------------------------------- */
+
+.wb-right-header {
+  gap: var(--sp-2);
+}
+
+#wb-skin-list {
+  overscroll-behavior: contain;
+}
+
+.skin-item {
+  position: relative;
+  min-height: 54px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .skin-item:hover {
+    background-color: var(--bg-elevated);
+    border-color: var(--border-strong);
+  }
+}
+
+.skin-item.is-active {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.skin-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  width: 100%;
+}
+
+.skin-title {
+  line-height: 1.35;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.skin-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.skin-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.skin-badge--default {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.skin-badge--geom {
+  background-color: var(--status-ok-bg);
+  border: 1px solid var(--status-ok-border);
+  color: var(--status-ok-fg);
+}
+
+.skin-badge--mat {
+  background-color: var(--status-info-bg);
+  border: 1px solid var(--status-info-border);
+  color: var(--status-info-fg);
+}
+
+.skin-badge--warn {
+  background-color: var(--status-warn-bg);
+  border: 1px solid var(--status-warn-border);
+  color: var(--status-warn-fg);
+}
+
+.skin-badge--region {
+  color: #e1c9ff;
+  background: rgba(151, 91, 218, 0.16);
+  border-color: rgba(181, 133, 236, 0.4);
+}
+
+.skin-badge--err {
+  background-color: var(--status-err-bg);
+  border: 1px solid var(--status-err-border);
+  color: var(--status-err-fg);
+}
+
+.skin-tag-code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+#wb-skin-detail-box {
+  max-height: 220px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.45;
+}
+
+.skin-detail-title {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.skin-detail-list {
+  margin: 0;
+  padding-left: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--text-secondary);
+}
+
+.skin-detail-list code {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------------------
+   5. 设置弹窗与状态徽标增强
+   -------------------------------------------------------------------------- */
+
+#settings-env-probes[data-state="ok"] {
+  background-color: var(--status-ok-bg);
+  border-color: var(--status-ok-border);
+  color: var(--status-ok-fg);
+}
+
+#settings-env-probes[data-state="warn"] {
+  background-color: var(--status-warn-bg);
+  border-color: var(--status-warn-border);
+  color: var(--status-warn-fg);
+}
+
+#settings-env-probes[data-state="err"] {
+  background-color: var(--status-err-bg);
+  border-color: var(--status-err-border);
+  color: var(--status-err-fg);
+}
+
+/* --------------------------------------------------------------------------
+   6. 窄屏响应式兜底（1024px 边界保持三栏防坍塌）
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1279px) {
+  #wb-viewport-toolbar {
+    flex-wrap: wrap;
+  }
+
+  #wb-preview-badge {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 1023px) {
+  #wb-left-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  #wb-right-panel {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  #wb-skin-list {
+    max-height: 280px;
+  }
+}

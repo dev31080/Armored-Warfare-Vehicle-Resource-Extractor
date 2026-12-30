@@ -1,0 +1,3811 @@
+{
+ "prefix": "OH_Vehicles_Generic.SkinVFX.ZTQ15_",
+ "period": 15,
+ "fps": 30,
+ "nodes": {
+  "antennaMovementSmoke/root/smoke": {
+   "count": 35.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.7,
+   "random": 0.35,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "texture": "textures/effects/smokenclouds/simplesmoke_02.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    14,
+    37,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.35,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.08,
+   "stretchCurve": [],
+   "speed": 0.3,
+   "drag": 1.0,
+   "gravity": -0.07
+  },
+  "hullRailings/root/foam": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 3.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_hull_foam_mesh.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    99,
+    197
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "hullRailings/root/foam1": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 1.5,
+   "life": 3.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_hull_foam_mesh_alternative.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    99,
+    197
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "hullRailings/root/lightnings": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqLightnings_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_hull_energy_lightnings.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.12,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    209,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 8.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "hullRailings/root/lightnings/sparksLightSources": {
+   "count": 5.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    3,
+    88,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 150.0,
+   "radius": 0.5,
+   "intensity": 15.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     207,
+     49
+    ],
+    [
+     52,
+     197,
+     27,
+     229
+    ],
+    [
+     130,
+     87,
+     215,
+     41
+    ],
+    [
+     174,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.01,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "hullRailings/root/lightnings/sparks1": {
+   "count": 100.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.3,
+   "random": 0.4,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.243,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    140,
+    255,
+    3
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 4.5,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.011,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "turretRailings/root/foam": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 3.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_turret_foam_mesh.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    99,
+    197
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "turretRailings/root/foam1": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 1.5,
+   "life": 3.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_turret_foam_mesh_variation.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    99,
+    197
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "turretRailings/root/lightnings": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqLightnings_alphaPan",
+   "mesh": "objects/effects/particlesadvanced/ztq_turret_tribranches.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.12,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    209,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 8.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "turretRailings/root/lightnings/sparksLightSources": {
+   "count": 5.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    3,
+    88,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 150.0,
+   "radius": 0.5,
+   "intensity": 15.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     207,
+     49
+    ],
+    [
+     52,
+     197,
+     27,
+     229
+    ],
+    [
+     130,
+     87,
+     215,
+     41
+    ],
+    [
+     174,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.01,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "turretRailings/root/lightnings/sparks1": {
+   "count": 100.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.3,
+   "random": 0.4,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.243,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    140,
+    255,
+    3
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 4.5,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.011,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "turretRailings_smoke/lightnings": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "",
+   "mesh": "objects/effects/particlesadvanced/ztq_turret_smoke_spawner.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.0,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    209,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 8.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "turretRailings_smoke/lightnings/smoke": {
+   "count": 40.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.7,
+   "random": 0.35,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/smokenclouds/simplesmoke_02.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    14,
+    37,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     93,
+     40,
+     40
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.08,
+   "stretchCurve": [],
+   "speed": 0.3,
+   "drag": 1.0,
+   "gravity": -0.03
+  },
+  "antennaBeam/root/lightnings": {
+   "count": 9.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 2.7,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqLightnings",
+   "mesh": "objects/effects/particlesadvanced/energytribranch.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     67,
+     255,
+     0,
+     0
+    ],
+    [
+     205,
+     255,
+     50,
+     219
+    ],
+    [
+     217,
+     52,
+     0,
+     244
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    211,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 3.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.6,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     60,
+     255,
+     0,
+     0
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 0.76,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/lightnings/sparksLightSources": {
+   "count": 0.1,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    3,
+    88,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 150.0,
+   "radius": 0.5,
+   "intensity": 15.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     207,
+     49
+    ],
+    [
+     52,
+     197,
+     27,
+     229
+    ],
+    [
+     130,
+     87,
+     215,
+     41
+    ],
+    [
+     174,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.01,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/lightnings/sparks1": {
+   "count": 10.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.3,
+   "random": 0.4,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.243,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    141,
+    255,
+    3
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 150.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.006,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/foamyBlueAtmosphere": {
+   "count": 6.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 3.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy",
+   "mesh": "objects/effects/particlesadvanced/cannonfoam.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.12,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     0,
+     0
+    ],
+    [
+     194,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    100,
+    199
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     60,
+     255,
+     0,
+     0
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.27,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/spiral": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqSpiralLines",
+   "mesh": "objects/effects/particlesadvanced/ztq15_spiral1.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.105,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    182,
+    182
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.35,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/spiral1": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqSpiralLines",
+   "mesh": "objects/effects/particlesadvanced/ztq15_spiral2.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.105,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    124,
+    253,
+    1
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.35,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "antennaBeam/root/trailAtGunPoint": {
+   "count": 8.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.6,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/techicalntest/twolines.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     51,
+     255,
+     193,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    19,
+    84,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.12,
+   "sizeCurve": [
+    [
+     0,
+     180,
+     18,
+     18
+    ],
+    [
+     183,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 1.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "hullRailings_smoke/lightnings": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "",
+   "mesh": "objects/effects/particlesadvanced/ztq_hull_smoke_spawner.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.0,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    209,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 8.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "hullRailings_smoke/lightnings/smoke": {
+   "count": 40.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.7,
+   "random": 0.35,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/smokenclouds/simplesmoke_02.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    14,
+    37,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     93,
+     40,
+     40
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.08,
+   "stretchCurve": [],
+   "speed": 0.3,
+   "drag": 1.0,
+   "gravity": -0.03
+  },
+  "cannonBeam/root/lightnings": {
+   "count": 15.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 7.3000002,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    -3.6700001,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqLightnings",
+   "mesh": "objects/effects/particlesadvanced/energytribranch.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     67,
+     255,
+     0,
+     0
+    ],
+    [
+     205,
+     255,
+     50,
+     219
+    ],
+    [
+     217,
+     52,
+     0,
+     244
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    148,
+    211,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 3.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 1.0,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     60,
+     255,
+     0,
+     0
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.75,
+   "drag": 0.76,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/lightnings/sparksLightSources": {
+   "count": 0.2,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    3,
+    88,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 150.0,
+   "radius": 0.5,
+   "intensity": 15.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     207,
+     49
+    ],
+    [
+     52,
+     197,
+     27,
+     229
+    ],
+    [
+     130,
+     87,
+     215,
+     41
+    ],
+    [
+     174,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.01,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/lightnings/sparks1": {
+   "count": 30.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.3,
+   "random": 0.4,
+   "enabled": 1,
+   "parented": 1,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/kepshreds.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.243,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     78,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    140,
+    255,
+    3
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 4.5,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.011,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.05,
+   "stretchCurve": [],
+   "speed": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/foamyBlueAtmosphere": {
+   "count": 10.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 10.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    -3.6700001,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqFoamyEnergy",
+   "mesh": "objects/effects/particlesadvanced/cannonfoam.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.12,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     0,
+     0
+    ],
+    [
+     194,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    100,
+    199
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.7,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     60,
+     255,
+     0,
+     0
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.37,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/spiral": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    -3.6700001,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqSpiralLines",
+   "mesh": "objects/effects/particlesadvanced/ztq15_spiral1.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.105,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    0,
+    182,
+    182
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/spiral1": {
+   "count": 1.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.0,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 0,
+   "offset": [
+    0.0,
+    -3.6700001,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "",
+   "material": "Materials/effects/ParticlesAdvancedMats/electricity/ztqSpiralLines",
+   "mesh": "objects/effects/particlesadvanced/ztq15_spiral2.cgf",
+   "facing": 2,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 0.105,
+   "alphaCurve": [],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    124,
+    253,
+    1
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 1.0,
+   "sizeCurve": [],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/superFlash1": {
+   "count": 5.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.5,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/oh_fx_sprites/lens_flares/fx_wschaos_flarestar_blueb.tif",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.209,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     115,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    19,
+    85,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 5.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.4,
+   "sizeCurve": [],
+   "aspect": 2.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/superFlash2": {
+   "count": 5.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.0,
+   "random": 0.5,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/oh_fx_sprites/glow/fx_flare_glow.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.403,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     115,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    19,
+    85,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.1,
+   "sizeCurve": [],
+   "aspect": 22.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonBeam/root/trailAtGunPoint": {
+   "count": 8.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 0.6,
+   "random": 0.0,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "texture": "textures/effects/techicalntest/twolines.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 2,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 0,
+   "alpha": 1.0,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     51,
+     255,
+     193,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    19,
+    84,
+    253
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [],
+   "size": 0.12,
+   "sizeCurve": [
+    [
+     0,
+     180,
+     18,
+     18
+    ],
+    [
+     183,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "speed": 0.0,
+   "drag": 0.0,
+   "gravity": 0.0
+  },
+  "cannonMovementSmoke/root/smoke": {
+   "count": 60.0,
+   "duration": 0.0,
+   "delay": 0.0,
+   "life": 1.7,
+   "random": 0.35,
+   "enabled": 1,
+   "parented": 0,
+   "continuous": 1,
+   "offset": [
+    0.0,
+    -2.0699999,
+    0.0
+   ],
+   "spread": [
+    0.0,
+    1.7,
+    0.0
+   ],
+   "texture": "textures/effects/smokenclouds/simplesmoke_02.dds",
+   "material": "",
+   "mesh": "",
+   "facing": 0,
+   "orientVel": 0,
+   "blend": 1,
+   "tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "soft": 1,
+   "alpha": 0.2,
+   "alphaCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     128,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "clip": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "color": [
+    14,
+    37,
+    255
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "radius": 0.0,
+   "intensity": 0.0,
+   "lightCurve": [
+    [
+     0,
+     0,
+     193,
+     63
+    ],
+    [
+     46,
+     255,
+     193,
+     193
+    ],
+    [
+     71,
+     0,
+     193,
+     63
+    ],
+    [
+     130,
+     255,
+     63,
+     193
+    ],
+    [
+     177,
+     0,
+     193,
+     63
+    ],
+    [
+     212,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "size": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "aspect": 1.0,
+   "stretch": 0.08,
+   "stretchCurve": [],
+   "speed": 0.3,
+   "drag": 1.0,
+   "gravity": -0.07
+  }
+ },
+ "groups": [
+  {
+   "node": "antennaMovementSmoke/root/smoke",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "sprite",
+   "key": "g0"
+  },
+  {
+   "node": "antennaMovementSmoke/root/smoke",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "sprite",
+   "key": "g1"
+  },
+  {
+   "node": "hullRailings/root/foam",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g2"
+  },
+  {
+   "node": "hullRailings/root/foam1",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g3"
+  },
+  {
+   "node": "hullRailings/root/lightnings",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": 0.9999999403953552
+  },
+  {
+   "node": "hullRailings/root/lightnings/sparksLightSources",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g5"
+  },
+  {
+   "node": "hullRailings/root/lightnings/sparks1",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g6"
+  },
+  {
+   "node": "turretRailings/root/foam",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g7"
+  },
+  {
+   "node": "turretRailings/root/foam1",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g8"
+  },
+  {
+   "node": "turretRailings/root/lightnings",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "scale": 0.9999999403953552
+  },
+  {
+   "node": "turretRailings/root/lightnings/sparksLightSources",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g10"
+  },
+  {
+   "node": "turretRailings/root/lightnings/sparks1",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g11"
+  },
+  {
+   "node": "turretRailings_smoke/lightnings",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "spawner"
+  },
+  {
+   "node": "turretRailings_smoke/lightnings/smoke",
+   "helper": "weapon04Out",
+   "bind": [
+    -0.0,
+    0.4509277,
+    1.5422001
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "sprite",
+   "key": "g13"
+  },
+  {
+   "node": "antennaBeam/root/lightnings",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g14"
+  },
+  {
+   "node": "antennaBeam/root/lightnings",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g15"
+  },
+  {
+   "node": "antennaBeam/root/lightnings/sparksLightSources",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g16"
+  },
+  {
+   "node": "antennaBeam/root/lightnings/sparksLightSources",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g17"
+  },
+  {
+   "node": "antennaBeam/root/lightnings/sparks1",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g18"
+  },
+  {
+   "node": "antennaBeam/root/lightnings/sparks1",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g19"
+  },
+  {
+   "node": "antennaBeam/root/foamyBlueAtmosphere",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g20"
+  },
+  {
+   "node": "antennaBeam/root/foamyBlueAtmosphere",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g21"
+  },
+  {
+   "node": "antennaBeam/root/spiral",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "scale": 0.34999996423721313,
+   "degrees": -110,
+   "angle": 0.0395017
+  },
+  {
+   "node": "antennaBeam/root/spiral",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "scale": 0.34999996423721313,
+   "degrees": -110,
+   "angle": 0.0395363
+  },
+  {
+   "node": "antennaBeam/root/spiral1",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "scale": 0.34999996423721313,
+   "degrees": 180,
+   "angle": 0.5065731
+  },
+  {
+   "node": "antennaBeam/root/spiral1",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "scale": 0.34999996423721313,
+   "degrees": 180,
+   "angle": 0.50656
+  },
+  {
+   "node": "antennaBeam/root/trailAtGunPoint",
+   "helper": "weapon03Out",
+   "bind": [
+    0.4421387,
+    -1.6486816,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g26"
+  },
+  {
+   "node": "antennaBeam/root/trailAtGunPoint",
+   "helper": "weapon02Out",
+   "bind": [
+    -0.5822754,
+    -1.5686646,
+    2.3610001
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g27"
+  },
+  {
+   "node": "hullRailings_smoke/lightnings",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "spawner"
+  },
+  {
+   "node": "hullRailings_smoke/lightnings/smoke",
+   "helper": "weapon05Out",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "sprite",
+   "key": "g29"
+  },
+  {
+   "node": "cannonBeam/root/lightnings",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g30"
+  },
+  {
+   "node": "cannonBeam/root/lightnings/sparksLightSources",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g31"
+  },
+  {
+   "node": "cannonBeam/root/lightnings/sparks1",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g32"
+  },
+  {
+   "node": "cannonBeam/root/foamyBlueAtmosphere",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "mesh",
+   "key": "g33"
+  },
+  {
+   "node": "cannonBeam/root/spiral",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.0,
+    2.1099854,
+    1.8635406
+   ],
+   "scale": 0.9999999403953552,
+   "degrees": -110,
+   "angle": 0.039598
+  },
+  {
+   "node": "cannonBeam/root/spiral1",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "fixed",
+   "position": [
+    -0.0,
+    2.1099854,
+    1.8635406
+   ],
+   "scale": 0.9999999403953552,
+   "degrees": 180,
+   "angle": 0.5063778
+  },
+  {
+   "node": "cannonBeam/root/superFlash1",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g36"
+  },
+  {
+   "node": "cannonBeam/root/superFlash2",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g37"
+  },
+  {
+   "node": "cannonBeam/root/trailAtGunPoint",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.0
+   ],
+   "kind": "sprite",
+   "key": "g38"
+  },
+  {
+   "node": "cannonMovementSmoke/root/smoke",
+   "helper": "cannonOut",
+   "bind": [
+    -0.0,
+    5.7799683,
+    1.8635406
+   ],
+   "speed": [
+    0.0,
+    0.20000000298023224
+   ],
+   "kind": "sprite",
+   "key": "g39"
+  }
+ ],
+ "meshAmbient": [
+  2.343892108749699,
+  3.157256037424626,
+  3.795859936197756
+ ],
+ "meshEmissionFactor": 2.0
+}

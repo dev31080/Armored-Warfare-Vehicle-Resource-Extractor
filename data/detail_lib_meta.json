@@ -1,0 +1,122 @@
+{
+  "0": {
+    "index": 0,
+    "name": "wot01",
+    "diffuse_path": "textures/layered_lib/wot01.dds",
+    "normal_path": "textures/layered_lib/wot01_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "通用漆面/金属基础微表面细节"
+  },
+  "1": {
+    "index": 1,
+    "name": "wot02",
+    "diffuse_path": "textures/layered_lib/wot02.dds",
+    "normal_path": "textures/layered_lib/wot02_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "通用漆面/金属纹理细节 02"
+  },
+  "2": {
+    "index": 2,
+    "name": "wot03",
+    "diffuse_path": "textures/layered_lib/wot03.dds",
+    "normal_path": "textures/layered_lib/wot03_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "通用漆面/金属纹理细节 03"
+  },
+  "3": {
+    "index": 3,
+    "name": "wot04",
+    "diffuse_path": "textures/layered_lib/wot04.dds",
+    "normal_path": "textures/layered_lib/wot04_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "通用漆面/金属纹理细节 04"
+  },
+  "4": {
+    "index": 4,
+    "name": "viking01",
+    "diffuse_path": "textures/layered_lib/viking01.dds",
+    "normal_path": "textures/layered_lib/viking01_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "编织/纹理细节 01"
+  },
+  "5": {
+    "index": 5,
+    "name": "leather",
+    "diffuse_path": "textures/layered_lib/leather.dds",
+    "normal_path": "textures/layered_lib/leather_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "皮革/织物表面细节"
+  },
+  "6": {
+    "index": 6,
+    "name": "snow",
+    "diffuse_path": "textures/layered_lib/snow.dds",
+    "normal_path": "textures/layered_lib/snow_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "积雪/冰霜覆盖细节"
+  },
+  "7": {
+    "index": 7,
+    "name": "dirt",
+    "diffuse_path": "textures/layered_lib/dirt.dds",
+    "normal_path": "textures/layered_lib/dirt_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "泥土/尘埃覆盖细节（Dirt 例外：GlobalAlpha=1, A=7）"
+  },
+  "8": {
+    "index": 8,
+    "name": "BumpedMetal",
+    "diffuse_path": "textures/layered_lib/bumpedmetal.dds",
+    "normal_path": "textures/layered_lib/bumpedmetal_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "凹凸金属细节（awr11.dll RVA 0x188B6C 实证索引 8）"
+  },
+  "9": {
+    "index": 9,
+    "name": "leather2",
+    "diffuse_path": "textures/layered_lib/leather2.dds",
+    "normal_path": "textures/layered_lib/leather2_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "皮革/橡胶表面细节 02"
+  },
+  "10": {
+    "index": 10,
+    "name": "MetSand01",
+    "diffuse_path": "textures/layered_lib/metsand01.dds",
+    "normal_path": "textures/layered_lib/metsand01_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "VT-5 等车辆使用的防滑金属砂粒细节（awr11.dll RVA 0x188B6C 实证索引 10）"
+  },
+  "11": {
+    "index": 11,
+    "name": "Damaged",
+    "diffuse_path": "textures/layered_lib/damaged.dds",
+    "normal_path": "textures/layered_lib/damaged_nm.dds",
+    "diffuse_mip_count": 7,
+    "normal_mip_count": 7,
+    "verified_in_pak_index": true,
+    "notes": "战损残骸烧蚀细节（索引 11）"
+  }
+}

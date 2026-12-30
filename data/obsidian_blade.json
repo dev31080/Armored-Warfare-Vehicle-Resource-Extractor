@@ -1,0 +1,1386 @@
+{
+ "prefix": "OH_Vehicles_Generic.SkinVFX.ZTZ-20_ObsidianBlade.",
+ "groups": [
+  {
+   "name": "CannonMask",
+   "helper": "VFX_0",
+   "speed": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CannonMask_Stay",
+   "helper": "VFX_0",
+   "speed": [
+    0.0,
+    0.10000000149011612
+   ]
+  },
+  {
+   "name": "CannonMask_Move",
+   "helper": "VFX_0",
+   "speed": [
+    0.10000000149011612,
+    1.0
+   ]
+  },
+  {
+   "name": "Turret",
+   "helper": "VFX_1",
+   "speed": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Hull",
+   "helper": "VFX_2",
+   "speed": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HullSideSkirt_Common",
+   "helper": "VFX_3",
+   "speed": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HullSideSkirt_Common_Stay",
+   "helper": "VFX_3",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ]
+  },
+  {
+   "name": "HullSideSkirt_Common",
+   "helper": "VFX_4",
+   "speed": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "HullSideSkirt_Common_Stay",
+   "helper": "VFX_4",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ]
+  },
+  {
+   "name": "HullSideSkirt_L_Stay",
+   "helper": "VFX_3",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ]
+  },
+  {
+   "name": "HullSideSkirt_R_Stay",
+   "helper": "VFX_4",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ]
+  }
+ ],
+ "helpers": {
+  "VFX_0": {
+   "name": "VFX_0",
+   "position": "0,0,0",
+   "usePartPos": "",
+   "useLocalPos": "0",
+   "direction": "0,1,0",
+   "part": "cannon",
+   "id": "",
+   "joint": "",
+   "bind": [
+    -0.0,
+    1.320007,
+    2.036676
+   ]
+  },
+  "VFX_1": {
+   "name": "VFX_1",
+   "position": "0,0,0",
+   "usePartPos": "",
+   "useLocalPos": "0",
+   "direction": "0,1,0",
+   "part": "turret",
+   "id": "",
+   "joint": "",
+   "bind": [
+    0.000977,
+    -0.308777,
+    1.679445
+   ]
+  },
+  "VFX_2": {
+   "name": "VFX_2",
+   "position": "0,0,0",
+   "usePartPos": "",
+   "useLocalPos": "0",
+   "direction": "0,1,0",
+   "part": "hull",
+   "id": "",
+   "joint": "",
+   "bind": [
+    -0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  "VFX_3": {
+   "name": "VFX_3",
+   "position": "-1.69,-0.143,0.71",
+   "usePartPos": "",
+   "useLocalPos": "0",
+   "direction": "0,1,0",
+   "part": "hull",
+   "id": "",
+   "joint": "",
+   "bind": [
+    -1.689941,
+    -0.143005,
+    0.709999
+   ]
+  },
+  "VFX_4": {
+   "name": "VFX_4",
+   "position": "1.69,-0.143,0.71",
+   "usePartPos": "",
+   "useLocalPos": "0",
+   "direction": "0,1,0",
+   "part": "hull",
+   "bind": [
+    1.689941,
+    -0.143005,
+    0.709999
+   ]
+  }
+ },
+ "materials": {
+  "ghosty_smoke": {
+   "name": "materials/effects/particlesfxgames/smokeseq/ghosty_smoke",
+   "shader": "Particles",
+   "textures": {
+    "0": "textures/oh_fx_sprites/debug/smoke_ghosty_small_seq_4x32.hip.tif"
+   },
+   "constants": [
+    0.843369722366333,
+    0.40982577204704285,
+    0.06381487101316452,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.007874015718698502,
+    0.0,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "params": {
+    "SoftParticlesScale": 1.0,
+    "GlobalIlluminationAmount": 1.0,
+    "FresnelScale": 1.0,
+    "FresnelBias": 1.0
+   }
+  },
+  "smoothheatdist": {
+   "name": "materials/effects/particlesadvancedmats/distortion/smoothheatdist",
+   "shader": "Particles",
+   "textures": {
+    "1": "textures/oh_fx_sprites/smoke/fx_smoke_distortion_01_ddn.dds"
+   },
+   "constants": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.03921568766236305,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "params": {
+    "SoftParticlesScale": 1.0,
+    "GlobalIlluminationAmount": 1.0,
+    "FresnelScale": 0.0,
+    "RefrBumpScale": 0.05000000074505806,
+    "FresnelBias": 0.0
+   }
+  },
+  "ember": {
+   "name": "materials/particle/ember",
+   "shader": "Particles",
+   "textures": {
+    "0": "textures/oh_fx_sprites/glow/fx_glow01.dds",
+    "9": "textures/oh_fx_sprites/noise/fx_noise.dds"
+   },
+   "constants": [
+    1.0,
+    0.48776522278785706,
+    0.046148840337991714,
+    1.0,
+    1.0,
+    0.5542271137237549,
+    0.10871115326881409,
+    0.03921568766236305,
+    1.0,
+    0.48776522278785706,
+    0.046148840337991714,
+    10.0
+   ],
+   "params": {
+    "SoftParticlesScale": 1.0,
+    "GlobalIlluminationAmount": 1.0,
+    "FresnelScale": 1.0,
+    "FresnelBias": 1.0
+   }
+  }
+ },
+ "textures": {
+  "smoke": "textures/oh_fx_sprites/debug/smoke_ghosty_small_seq_4x32.hip.tif",
+  "heat": "textures/oh_fx_sprites/smoke/fx_smoke_distortion_01_ddn.dds",
+  "ember": "textures/oh_fx_sprites/glow/fx_glow01.dds",
+  "noise": "textures/oh_fx_sprites/noise/fx_noise.dds"
+ },
+ "nodes": {
+  "HullSideSkirt_Common_Stay/0_smoke_fall": {
+   "slot": "smoke",
+   "count": 10,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.0,
+    0.93,
+    0.2
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    180.0
+   ],
+   "angle": 5.0,
+   "speed": 1.0,
+   "speedRandom": 0.2,
+   "drag": 1.0,
+   "gravity": 0.01,
+   "alpha": 0.425,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     144,
+     255
+    ],
+    [
+     170,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.5,
+   "sizeRandom": 0.4,
+   "sizeCurve": [
+    [
+     0,
+     151
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 1.0,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "HullSideSkirt_Common_Stay/1_smoke_start": {
+   "slot": "smoke",
+   "count": 20,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.0,
+    0.93,
+    0.06
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    180.0
+   ],
+   "angle": 5.0,
+   "speed": 0.5,
+   "speedRandom": 0.2,
+   "drag": 2.0,
+   "gravity": 0.01,
+   "alpha": 0.45,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     144,
+     255
+    ],
+    [
+     170,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.4,
+   "sizeRandom": 0.4,
+   "sizeCurve": [
+    [
+     0,
+     151
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 0.5,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "HullSideSkirt_Common_Stay/2_distort": {
+   "slot": "heat",
+   "count": 20,
+   "life": 2.0,
+   "lifetimeRandom": 0.301,
+   "offset": [
+    0.0,
+    0.93,
+    0.54
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    180.0
+   ],
+   "angle": 5.0,
+   "speed": 2.0,
+   "speedRandom": 0.35,
+   "drag": 2.0,
+   "gravity": -0.005,
+   "alpha": 0.05,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     126,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 1.0,
+   "emissive": 0.0,
+   "size": 0.6,
+   "sizeRandom": 0.35,
+   "sizeCurve": [
+    [
+     0,
+     145
+    ],
+    [
+     255,
+     243
+    ]
+   ],
+   "stretch": 0.5,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "HullSideSkirt_Common_Stay/3_sparks_mini": {
+   "slot": "ember",
+   "count": 30,
+   "life": 2.0,
+   "lifetimeRandom": 0.5,
+   "offset": [
+    0.0,
+    0.93,
+    0.0
+   ],
+   "color": [
+    196,
+    165,
+    12
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    180.0
+   ],
+   "angle": 40.0,
+   "speed": 1.0,
+   "speedRandom": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0,
+   "alpha": 0.095,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     33,
+     249
+    ],
+    [
+     171,
+     255
+    ],
+    [
+     251,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "size": 0.01,
+   "sizeRandom": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "stretch": 0.037,
+   "stretchCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     114,
+     0
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "delay": 0.0,
+   "orientVelocity": true
+  },
+  "HullSideSkirt_Common/0_Light": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.0,
+    0.59,
+    0.0
+   ],
+   "color": [
+    211,
+    113,
+    47
+   ],
+   "radius": 1.92,
+   "intensity": 10.0,
+   "area": true,
+   "fov": 135.5,
+   "width": 2.3,
+   "height": 0.1,
+   "softness": 1.0,
+   "delay": 0.0
+  },
+  "HullSideSkirt_Common/1_sparks": {
+   "slot": "ember",
+   "count": 10,
+   "life": 2.0,
+   "lifetimeRandom": 0.5,
+   "offset": [
+    0.0,
+    0.93,
+    0.0
+   ],
+   "color": [
+    196,
+    165,
+    12
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    180.0
+   ],
+   "angle": 40.0,
+   "speed": 0.5,
+   "speedRandom": 0.5,
+   "drag": 1.0,
+   "gravity": 0.0,
+   "alpha": 0.095,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     33,
+     249
+    ],
+    [
+     171,
+     255
+    ],
+    [
+     251,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "size": 0.02,
+   "sizeRandom": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "stretch": 0.037,
+   "stretchCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     114,
+     0
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "delay": 0.0,
+   "orientVelocity": true
+  },
+  "HullSideSkirt_L_Stay": {
+   "slot": "smoke",
+   "count": 30,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.03,
+    0.93,
+    -0.67
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    270.0
+   ],
+   "angle": 5.0,
+   "speed": 0.4,
+   "speedRandom": 0.2,
+   "drag": 1.0,
+   "gravity": 0.01,
+   "alpha": 0.336,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     144,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.6,
+   "sizeRandom": 0.3,
+   "sizeCurve": [
+    [
+     0,
+     139
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "delay": 1.0,
+   "orientVelocity": false,
+   "verticalAcceleration": -0.13
+  },
+  "HullSideSkirt_R_Stay": {
+   "slot": "smoke",
+   "count": 30,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.03,
+    0.93,
+    -0.67
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.0,
+    1.9,
+    0.0
+   ],
+   "focus": [
+    90.0,
+    90.0
+   ],
+   "angle": 5.0,
+   "speed": 0.4,
+   "speedRandom": 0.2,
+   "drag": 1.0,
+   "gravity": 0.01,
+   "alpha": 0.336,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     144,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.6,
+   "sizeRandom": 0.3,
+   "sizeCurve": [
+    [
+     0,
+     139
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "delay": 1.0,
+   "orientVelocity": false,
+   "verticalAcceleration": -0.13
+  },
+  "CannonMask_Stay/0_distort": {
+   "slot": "heat",
+   "count": 40,
+   "life": 8.0,
+   "lifetimeRandom": 0.301,
+   "offset": [
+    0.0,
+    1.33,
+    0.0
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "spread": [
+    0.1,
+    0.0,
+    0.1
+   ],
+   "focus": [
+    170.0,
+    0.0
+   ],
+   "angle": 15.0,
+   "speed": 0.5,
+   "speedRandom": 0.35,
+   "drag": 0.1,
+   "gravity": -0.005,
+   "alpha": 0.035,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     117,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 1.0,
+   "emissive": 0.0,
+   "size": 0.685,
+   "sizeRandom": 0.35,
+   "sizeCurve": [
+    [
+     0,
+     70
+    ],
+    [
+     255,
+     243
+    ]
+   ],
+   "stretch": 0.0,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "CannonMask_Stay/1_sparks_mini": {
+   "slot": "ember",
+   "count": 40,
+   "life": 2.0,
+   "lifetimeRandom": 0.5,
+   "offset": [
+    0.0,
+    0.41,
+    0.0
+   ],
+   "color": [
+    196,
+    165,
+    12
+   ],
+   "spread": [
+    0.3,
+    0.6,
+    0.3
+   ],
+   "focus": [
+    170.0,
+    0.0
+   ],
+   "angle": 40.0,
+   "speed": 1.0,
+   "speedRandom": 0.5,
+   "drag": 2.0,
+   "gravity": -0.02,
+   "alpha": 0.095,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     33,
+     249
+    ],
+    [
+     171,
+     255
+    ],
+    [
+     251,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "size": 0.01,
+   "sizeRandom": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "stretch": 0.15,
+   "stretchCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     114,
+     0
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "delay": 0.0,
+   "orientVelocity": true
+  },
+  "CannonMask_Stay/2_sparks_single_big": {
+   "slot": "ember",
+   "count": 5,
+   "life": 2.0,
+   "lifetimeRandom": 0.5,
+   "offset": [
+    0.0,
+    0.41,
+    0.0
+   ],
+   "color": [
+    196,
+    165,
+    12
+   ],
+   "spread": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "focus": [
+    170.0,
+    0.0
+   ],
+   "angle": 40.0,
+   "speed": 1.5,
+   "speedRandom": 0.5,
+   "drag": 2.0,
+   "gravity": -0.07,
+   "alpha": 0.095,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     33,
+     249
+    ],
+    [
+     171,
+     255
+    ],
+    [
+     251,
+     0
+    ]
+   ],
+   "colorCurve": [],
+   "lit": 0.0,
+   "emissive": 1.0,
+   "size": 0.01,
+   "sizeRandom": 0.5,
+   "sizeCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "stretch": 0.2,
+   "stretchCurve": [
+    [
+     0,
+     255
+    ],
+    [
+     114,
+     0
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "delay": 0.0,
+   "orientVelocity": true
+  },
+  "CannonMask_Stay/3_smoke": {
+   "slot": "smoke",
+   "count": 3,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.0,
+    0.42,
+    0.05
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.3,
+    0.66,
+    0.3
+   ],
+   "focus": [
+    170.0,
+    0.0
+   ],
+   "angle": 15.0,
+   "speed": 0.6,
+   "speedRandom": 0.2,
+   "drag": 0.7,
+   "gravity": -0.01,
+   "alpha": 0.425,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     255
+    ],
+    [
+     170,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.35,
+   "sizeRandom": 0.2,
+   "sizeCurve": [
+    [
+     0,
+     81
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 0.4,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "CannonMask_Stay/4_Smoke_mini": {
+   "slot": "smoke",
+   "count": 5,
+   "life": 1.5,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.0,
+    0.32,
+    0.05
+   ],
+   "color": [
+    55,
+    55,
+    55
+   ],
+   "spread": [
+    0.25,
+    0.56,
+    0.25
+   ],
+   "focus": [
+    170.0,
+    0.0
+   ],
+   "angle": 20.0,
+   "speed": 0.6,
+   "speedRandom": 0.2,
+   "drag": 0.7,
+   "gravity": -0.01,
+   "alpha": 0.425,
+   "alphaCurve": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     255
+    ],
+    [
+     170,
+     255
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "colorCurve": [
+    [
+     15,
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     114,
+     71,
+     2
+    ]
+   ],
+   "lit": 1.0,
+   "emissive": 1.0,
+   "size": 0.25,
+   "sizeRandom": 0.2,
+   "sizeCurve": [
+    [
+     0,
+     81
+    ],
+    [
+     255,
+     255
+    ]
+   ],
+   "stretch": 0.449,
+   "stretchCurve": [],
+   "delay": 0.0,
+   "orientVelocity": false
+  },
+  "Turret/0_Light_1": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    -0.6,
+    0.85,
+    0.51
+   ],
+   "color": [
+    209,
+    113,
+    47
+   ],
+   "radius": 0.7,
+   "intensity": 15.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 0.5,
+   "height": 0.5,
+   "softness": 1.0,
+   "delay": 0.0
+  },
+  "Turret/1_Light_2": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.38,
+    -0.79,
+    1.22
+   ],
+   "color": [
+    209,
+    113,
+    47
+   ],
+   "radius": 0.7,
+   "intensity": 10.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 1.0,
+   "height": 1.0,
+   "softness": 1.0,
+   "delay": 0.0
+  },
+  "CannonMask/0_Light_": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.45,
+    0.14,
+    0.56
+   ],
+   "color": [
+    211,
+    113,
+    47
+   ],
+   "radius": 1.11,
+   "intensity": 10.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 1.0,
+   "height": 1.0,
+   "softness": 1.0,
+   "delay": 0.0
+  },
+  "CannonMask/1_Light_1": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    -0.45,
+    0.14,
+    0.56
+   ],
+   "color": [
+    211,
+    113,
+    47
+   ],
+   "radius": 1.11,
+   "intensity": 10.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 1.0,
+   "height": 1.0,
+   "softness": 1.0,
+   "delay": 0.0
+  },
+  "Hull/0_Light_1": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    0.49,
+    1.73,
+    1.69
+   ],
+   "color": [
+    209,
+    113,
+    47
+   ],
+   "radius": 1.0,
+   "intensity": 10.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 0.5,
+   "height": 0.5,
+   "softness": 0.0,
+   "delay": 0.0
+  },
+  "Hull/1_Light_2": {
+   "slot": "light",
+   "count": 1,
+   "life": 0.0,
+   "lifetimeRandom": 0.0,
+   "offset": [
+    -0.49,
+    1.73,
+    1.69
+   ],
+   "color": [
+    209,
+    113,
+    47
+   ],
+   "radius": 1.0,
+   "intensity": 10.0,
+   "area": false,
+   "fov": 180.0,
+   "width": 0.5,
+   "height": 0.5,
+   "softness": 0.0,
+   "delay": 0.0
+  }
+ },
+ "atlas": {
+  "cols": 32,
+  "rows": 4,
+  "variants": 4,
+  "frames": 32,
+  "fps": 22.0,
+  "cycle": 0,
+  "blend": true,
+  "advance": 0.96875
+ },
+ "smokeLighting": {
+  "ambient": [3.6846724,4.2692776,4.7282743,0.4375],
+  "sunRGB": [10.98900032,7.03167629,4.91791201],
+  "sunDirection": [-0.92505062,0.05627039,0.37565258],
+  "glowPower": 2.0,
+  "projectors": [
+   {"position":[0.19006,4.14594,9.013],"radius":10,"rgb":[1.374275,1.509771,1.726115],"direction":[0.00392157,0.00392157,-1],"threshold":0.81568627},
+   {"position":[-6.38293,9.34198,1.556],"radius":14,"rgb":[9.652591,5.987566,2.620427],"direction":[0.67058824,-0.68627451,0.27058824],"threshold":0.76470588},
+   {"position":[6.521,8.84595,1.778],"radius":12,"rgb":[3.452231,2.41693,2.319554],"direction":[-0.7254902,-0.63137255,0.23921569],"threshold":0.76470588},
+   {"position":[-5.76892,-4.72107,2.405],"radius":12,"rgb":[10.356692,7.250791,6.958663],"direction":[0.75686275,0.65490196,0.12156863],"threshold":0.76470588},
+   {"position":[9.48401,-3.35003,0.208],"radius":12,"rgb":[3.452231,2.41693,2.319554],"direction":[-0.85882353,0.49803922,0.06666667],"threshold":0.76470588},
+   {"position":[-0.56995,-5.04907,3.462],"radius":12,"rgb":[4.105417,2.874231,2.75843],"direction":[0.11372549,0.99215686,-0.12156863],"threshold":0.76470588}
+  ]
+ },
+ "schema": 3
+}

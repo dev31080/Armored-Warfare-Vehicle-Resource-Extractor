@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armored Warfare Vehicle Resource Extractor</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js",
+        "three/addons/": "./vendor/three/"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./styles/tokens.css?v=20261230-lang">
+  <link rel="stylesheet" href="./styles/list_view.css?v=20261229-nation-scroll">
+  <link rel="stylesheet" href="./styles/workbench.css?v=20261230-browse">
+</head>
+<body>
+  <div id="app-shell">
+    <!-- 全局顶部单行导航与环境状态栏 -->
+    <header id="app-topbar">
+      <div id="topbar-brand">
+        <span class="brand-mark">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>装甲战争载具资源提取器</span>
+        </span>
+        <button type="button" id="btn-topbar-back" class="btn btn-ghost" hidden>
+          <span aria-hidden="true">&larr;</span>
+          <span>返回载具列表</span>
+        </button>
+        <span id="topbar-crumb-vehicle" class="crumb-vehicle" hidden></span>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="language-switch" role="group" aria-label="界面语言">
+          <button type="button" data-lang="zh-CN" lang="zh-CN" aria-pressed="true" title="中文" aria-label="中文">
+            <img class="nation-flag" src="/icons/nations/china.png" alt="">
+          </button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English" aria-label="English">
+            <img class="nation-flag" src="/icons/nations/uk.png" alt="">
+          </button>
+        </div>
+        <button type="button" id="env-status-pill" class="status-pill" title="查看并配置本机 PAK 与导出路径">
+          <span id="env-status-dot" class="status-dot" data-state="warn" aria-hidden="true"></span>
+          <span id="env-status-text" class="tabular-nums">正在探测环境配置...</span>
+        </button>
+        <button type="button" id="btn-open-settings" class="btn btn-secondary">
+          <span>环境与导出设置</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================================================================
+         页面 1：载具总览列表（高还原游戏 LIST OF VEHICLES）
+         =================================================================== -->
+    <section id="page-list" aria-label="载具目录列表">
+      <div id="list-main">
+        <div id="list-toolbar">
+          <div class="list-title-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 14h14l3 2v3H2v-3l1-2zm3-5h8l2 4H5l1-4zm8 1h7v2h-7v-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            <h1 id="list-title">载具列表</h1>
+            <span id="active-filter-chip" class="status-pill" hidden></span>
+          </div>
+
+          <div id="sort-controls" role="group" aria-label="载具排序方式">
+            <span class="sort-label">排序方式</span>
+            <button type="button" class="sort-btn is-active" data-sort="tier" aria-pressed="true">按等级</button>
+            <button type="button" class="sort-btn" data-sort="class" aria-pressed="false">按类型</button>
+            <button type="button" class="sort-btn" data-sort="name" aria-pressed="false">按名称</button>
+            <button type="button" id="btn-sort-dir" class="sort-btn tabular-nums" data-dir="desc" title="切换升序/降序">降序 &darr;</button>
+          </div>
+        </div>
+
+        <!-- 8x5 载具网格容器（每页 40 辆，由 list_view.js 动态填充） -->
+        <div id="vehicle-grid-region">
+          <div id="vehicle-grid" role="list" aria-label="载具网格">
+            <!-- 静态加载骨架占位，避免数据到达前视口空洞 -->
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+            <div class="veh-tile veh-tile--skeleton" data-placeholder="true" aria-hidden="true">
+              <div class="veh-tile-top"><span class="veh-badge veh-badge--skin">加载目录中</span></div>
+              <div class="veh-thumb-wrap"></div>
+              <div class="veh-tile-meta"><span class="veh-tier tabular-nums">--</span><span class="veh-name">等待数据...</span></div>
+            </div>
+          </div>
+
+          <div id="list-empty-state" class="empty-bar" hidden>
+            <span>当前筛选条件下没有匹配的载具。</span>
+            <button type="button" id="btn-empty-reset" class="btn btn-secondary">重置全部筛选</button>
+          </div>
+        </div>
+
+        <footer id="list-footer">
+          <nav id="pagination-bar" aria-label="载具列表分页">
+            <button type="button" id="btn-page-first" class="page-btn" aria-label="第一页">|&lt;</button>
+            <button type="button" id="btn-page-prev" class="page-btn" aria-label="上一页">&lt;</button>
+            <span id="page-indicator" class="tabular-nums">1 / 9</span>
+            <button type="button" id="btn-page-next" class="page-btn" aria-label="下一页">&gt;</button>
+            <button type="button" id="btn-page-last" class="page-btn" aria-label="最后一页">&gt;|</button>
+          </nav>
+        </footer>
+      </div>
+
+      <!-- 右侧 Filters 筛选栏 -->
+      <aside id="filter-sidebar" aria-label="载具筛选栏">
+        <div class="filter-header">
+          <h2>筛选条件</h2>
+        </div>
+
+        <div id="dealer-section" class="filter-section">
+          <h3 class="filter-section-title">经销商</h3>
+          <div id="filter-dealer-grid" role="group" aria-label="按经销商筛选"></div>
+          <button type="button" id="btn-dealer-all" class="btn btn-ghost filter-select-all" data-dealer="all" aria-label="全选经销商">全选</button>
+        </div>
+
+        <div class="filter-section">
+          <h3 class="filter-section-title">载具等级</h3>
+          <div id="filter-tier-grid" role="group" aria-label="按等级筛选">
+            <button type="button" class="tier-btn tabular-nums" data-tier="1" aria-pressed="false">1</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="2" aria-pressed="false">2</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="3" aria-pressed="false">3</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="4" aria-pressed="false">4</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="5" aria-pressed="false">5</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="6" aria-pressed="false">6</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="7" aria-pressed="false">7</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="8" aria-pressed="false">8</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="9" aria-pressed="false">9</button>
+            <button type="button" class="tier-btn tabular-nums" data-tier="10" aria-pressed="false">10</button>
+          </div>
+          <button type="button" id="btn-tier-all" class="btn btn-ghost filter-select-all" aria-label="全选载具等级">全选</button>
+        </div>
+
+        <div class="filter-section">
+          <h3 class="filter-section-title">载具类型</h3>
+          <div id="filter-class-grid" role="group" aria-label="按车种筛选">
+            <button type="button" class="class-btn" data-class="AFV" aria-pressed="false" title="装甲战车">战车</button>
+            <button type="button" class="class-btn" data-class="MBT" aria-pressed="false" title="主战坦克">主战</button>
+            <button type="button" class="class-btn" data-class="SPG" aria-pressed="false" title="自行火炮">火炮</button>
+            <button type="button" class="class-btn" data-class="LT" aria-pressed="false" title="轻型坦克">轻坦</button>
+            <button type="button" class="class-btn" data-class="TD" aria-pressed="false" title="坦克歼击车">歼击</button>
+          </div>
+        </div>
+
+        <div id="nationality-section" class="filter-section">
+          <h3 class="filter-section-title">载具国籍<span id="nationality-selection"></span></h3>
+          <div id="filter-nationality-grid" role="group" aria-label="按国籍筛选，可上下滚动和多选" tabindex="0"></div>
+          <button type="button" id="btn-nationality-all" class="btn btn-ghost filter-select-all" aria-label="全选载具国籍">全选</button>
+        </div>
+
+        <div class="filter-section">
+          <h3 class="filter-section-title">其他条件</h3>
+          <div id="filter-other-list">
+            <label class="check-item" for="chk-has-skins">
+              <span class="check-item-left">
+                <input type="checkbox" id="chk-has-skins" data-filter="has_skins">
+                <span>含专属涂装</span>
+              </span>
+              <span id="cnt-has-skins" class="check-count tabular-nums">--</span>
+            </label>
+            <label class="check-item" for="chk-has-geom">
+              <span class="check-item-left">
+                <input type="checkbox" id="chk-has-geom" data-filter="has_geom_modules">
+                <span>含几何替换模块</span>
+              </span>
+              <span id="cnt-has-geom" class="check-count tabular-nums">--</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <label class="filter-section-title" for="filter-search-input">搜索载具</label>
+          <div class="search-wrap">
+            <input type="search" id="filter-search-input" class="text-input" placeholder="输入载具名称或标识" autocomplete="off">
+            <button type="button" id="btn-clear-search" class="btn btn-ghost" hidden aria-label="清除搜索">&times;</button>
+          </div>
+        </div>
+
+        <div class="filter-footer">
+          <span id="vehicles-shown-count" class="tabular-nums">共 -- 辆载具</span>
+          <button type="button" id="btn-reset-filters" class="btn btn-secondary">重置筛选条件</button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ===================================================================
+         页面 2：单车提取工作台（严格三栏布局）
+         =================================================================== -->
+    <section id="page-workbench" aria-label="单车提取工作台" hidden>
+      <!-- 左侧栏：参数选择 + 导出说明 + 吸底「提取整车」按钮 -->
+      <aside id="wb-left-panel" aria-label="提取参数与执行">
+        <div id="wb-vehicle-header">
+          <button type="button" id="btn-back-to-list" class="btn btn-ghost">&larr; 返回载具列表</button>
+          <h2 id="wb-vehicle-name">未选择载具</h2>
+          <div id="wb-vehicle-meta" class="tabular-nums">-- · -- · --</div>
+          <code id="wb-vehicle-tag" class="mono">--</code>
+        </div>
+
+        <div id="wb-left-scroll">
+          <div class="wb-field">
+            <label class="wb-field-label" for="wb-mode-select">模型类型</label>
+            <select id="wb-mode-select" class="select-input">
+              <option value="intact">完好模型</option>
+              <option value="armor">装甲模型</option>
+              <option value="wreck">残骸模型</option>
+            </select>
+            <p id="wb-mode-note" class="wb-helper">提取完整外观、烘焙材质贴图，并生成骨架和基础动作。</p>
+          </div>
+
+          <div class="wb-field" id="wb-module-config-field">
+            <label class="wb-field-label" for="wb-module-config-select">模块配置</label>
+            <select id="wb-module-config-select" class="select-input">
+              <option value="default">默认出厂配置</option>
+            </select>
+          </div>
+
+          <div id="wb-forced-modules-banner" class="wb-alert-warn" hidden></div>
+
+          <div class="wb-field">
+            <label class="check-item" for="wb-chk-collision-proxies">
+              <span class="check-item-left">
+                <input type="checkbox" id="wb-chk-collision-proxies">
+                <span>保留物理碰撞代理</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="wb-field">
+            <span class="wb-field-label">可选模块</span>
+            <div id="wb-module-list" class="wb-module-list">
+              <span class="wb-helper">选择载具后加载可选模块。</span>
+            </div>
+          </div>
+
+          <div id="wb-export-summary" class="wb-field">
+            <div class="wb-field-row">
+              <span class="wb-field-label">导出目标目录</span>
+              <button type="button" id="btn-wb-change-dir" class="btn btn-ghost">更改</button>
+            </div>
+            <code id="wb-export-dir-display" class="mono wb-path-box">--</code>
+            <ul id="wb-export-contents" class="wb-contents-list">
+              <li>PAK 原始解包素材（.cdf / .cgf / .chr / .mtl / .dds）</li>
+              <li>烘焙标准贴图（基础色、环境光遮蔽、金属度、粗糙度、透明度、法线）</li>
+              <li>Blender 装配工程（.blend · 单骨架与动画轨道）</li>
+              <li>输出清单与日志（export_manifest.json）</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="wb-action-dock">
+          <div id="wb-progress-box" hidden>
+            <div class="wb-progress-meta">
+              <span id="wb-progress-stage">准备中...</span>
+              <span id="wb-elapsed-time" class="tabular-nums">00:00</span>
+            </div>
+            <div class="wb-progress-track">
+              <div id="wb-progress-bar" class="wb-progress-fill" style="width: 0%;"></div>
+            </div>
+            <div class="wb-progress-actions">
+              <button type="button" id="btn-cancel-extract" class="btn btn-ghost">取消</button>
+              <button type="button" id="btn-open-export-dir" class="btn btn-secondary" hidden>打开导出目录</button>
+            </div>
+          </div>
+
+          <button type="button" id="btn-toggle-logs" class="btn btn-ghost">展开执行日志</button>
+          <pre id="wb-log-drawer" class="mono" hidden></pre>
+
+          <button type="button" id="btn-extract-vehicle" class="btn btn-primary">提取整车</button>
+        </div>
+      </aside>
+
+      <!-- 中间栏：Three.js 3D 预览视口 -->
+      <main id="wb-center-viewport" aria-label="3D 模型预览视口">
+        <div id="wb-viewport-toolbar">
+          <span id="wb-preview-badge" class="status-pill tabular-nums">完好 · 默认涂装</span>
+          <div class="vp-btn-group">
+            <button type="button" id="btn-vp-reset" class="btn btn-secondary">复位视角</button>
+            <button type="button" id="btn-vp-wireframe" class="btn btn-secondary" aria-pressed="false">线框</button>
+            <button type="button" id="btn-vp-autorotate" class="btn btn-secondary" aria-pressed="false">自动旋转</button>
+            <button type="button" id="btn-vp-grid" class="btn btn-secondary" aria-pressed="true">网格</button>
+          </div>
+        </div>
+
+        <canvas id="three-canvas" aria-label="载具 3D 预览画布"></canvas>
+
+        <div id="wb-viewport-overlay">
+          <span id="wb-viewport-status">等待加载 3D 预览模型...</span>
+          <button type="button" id="btn-vp-retry" class="btn btn-secondary" hidden>重新生成预览</button>
+        </div>
+      </main>
+
+      <!-- 右侧栏：车辆专属涂装版本列表 -->
+      <aside id="wb-right-panel" aria-label="专属涂装版本">
+        <div class="wb-right-header">
+          <h3>专属涂装版本</h3>
+          <span id="wb-skin-count" class="status-pill tabular-nums">1</span>
+        </div>
+
+        <div id="wb-skin-list" role="radiogroup" aria-label="涂装版本选择">
+          <button type="button" class="skin-item is-active" data-skin-tag="__default__" aria-checked="true">
+            <span class="skin-title">默认涂装</span>
+            <span class="skin-meta">标准出厂涂装与基础几何</span>
+          </button>
+        </div>
+
+        <div id="wb-skin-detail-box">
+          <span>当前使用默认涂装。</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ===================================================================
+         环境与输出目录设置弹窗
+         =================================================================== -->
+    <div id="settings-dialog" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="settings-title" hidden>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h2 id="settings-title">环境与输出目录设置</h2>
+          <button type="button" id="btn-settings-close" class="btn btn-ghost" aria-label="关闭设置">&times;</button>
+        </div>
+
+        <div id="settings-env-probes" class="status-pill">环境状态待检测</div>
+
+        <div class="wb-field">
+          <label class="wb-field-label" for="cfg-pak-root">游戏根目录</label>
+          <input type="text" id="cfg-pak-root" class="text-input mono" autocomplete="off" placeholder="例如 D:\Steam\steamapps\common\Armored Warfare">
+          <button type="button" class="btn btn-secondary" data-browse="game_pak_root" aria-controls="cfg-pak-root" aria-label="浏览游戏根目录">浏览</button>
+        </div>
+
+        <div class="wb-field">
+          <label class="wb-field-label" for="cfg-export-dir">模型导出路径</label>
+          <input type="text" id="cfg-export-dir" class="text-input mono" autocomplete="off">
+          <button type="button" class="btn btn-secondary" data-browse="export_dir" aria-controls="cfg-export-dir" aria-label="浏览模型导出路径">浏览</button>
+        </div>
+
+        <div class="wb-field">
+          <label class="wb-field-label" for="cfg-blender-path">Blender 可执行文件路径</label>
+          <input type="text" id="cfg-blender-path" class="text-input mono" autocomplete="off" placeholder="例如 D:\Blender Foundation\Blender 5.3\blender.exe">
+          <button type="button" class="btn btn-secondary" data-browse="blender_exe" aria-controls="cfg-blender-path" aria-label="浏览Blender 可执行文件路径">浏览</button>
+        </div>
+
+        <div class="wb-field">
+          <label class="wb-field-label" for="cfg-cache-dir">预览缓存目录</label>
+          <input type="text" id="cfg-cache-dir" class="text-input mono" autocomplete="off">
+          <button type="button" class="btn btn-secondary" data-browse="preview_cache_dir" aria-controls="cfg-cache-dir" aria-label="浏览预览缓存目录">浏览</button>
+        </div>
+
+        <div class="wb-field">
+          <label class="wb-field-label" for="cfg-work-dir">临时工作目录</label>
+          <input type="text" id="cfg-work-dir" class="text-input mono" autocomplete="off">
+          <button type="button" class="btn btn-secondary" data-browse="temp_work_dir" aria-controls="cfg-work-dir" aria-label="浏览临时工作目录">浏览</button>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="btn-settings-cancel" class="btn btn-ghost">取消</button>
+          <button type="button" id="btn-settings-save" class="btn btn-primary">保存配置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./scripts/app.js?v=20261230-root-index"></script>
+</body>
+</html>

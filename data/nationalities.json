@@ -1,0 +1,556 @@
+[
+  {
+    "id": "usa",
+    "name": "美国",
+    "vehicles": [
+      "AMPV-30-Reaper-LV_Hull01",
+      "AMPV-30_Hull01",
+      "Abrams-AGDS_Hull01",
+      "Abrams-X_Hull01",
+      "CATTB_Hull01",
+      "DFSV_Hull01",
+      "Dragoon300-90_Hull01",
+      "ELKE_Hull01",
+      "Griffin-120_Hull01",
+      "Griffin-50_Hull01",
+      "HSTV-L_Hull01",
+      "LAV-150-90_Hull01",
+      "LAV-150_Hull01",
+      "LAV-300_Hull01",
+      "LAV-600_Hull01",
+      "M1-TTB_Hull01",
+      "M108_Hull01",
+      "M109A6_Hull01",
+      "M109_Hull01",
+      "M1128Stryker_Hull01",
+      "M113-ACAV_Hull01",
+      "M113-Hellfire_Hull01",
+      "M1134_Hull01",
+      "M1A1-Storm_Hull01",
+      "M1A1_Hull01",
+      "M1A2-SEP-v2-BTN_Hull01",
+      "M1A2-SEP-v2_Hull01",
+      "M1A2_Hull01",
+      "M1_Hull01",
+      "M2Bradley-AAWS-H_Hull01",
+      "M2Bradley_Hull01",
+      "M41_Hull01",
+      "M48-GAU-8_Hull01",
+      "M48A3_Hull01",
+      "M50-Ontos_Hull01",
+      "M551_Hull01",
+      "M60-2000_Hull01",
+      "M60A1_Hull01",
+      "M60A2_Hull01",
+      "M60A3-SLEP_Hull01",
+      "M60A3_Hull01",
+      "M60_Hull01",
+      "M8-BTN_Hull01",
+      "M8-MGM-166_Hull01",
+      "M8_Hull01",
+      "MBT-70_Hull01",
+      "MMEV_Hull01",
+      "MPF-LT_Hull01",
+      "RDF-LT-Ares_Hull01",
+      "RDF-LT_Hull01",
+      "RST-V-Shadow_Hull01",
+      "Stingray1_Hull01",
+      "Stingray2_Hull01",
+      "T249_Hull01",
+      "T92LT_Hull01",
+      "T92_Hull01",
+      "XM1-FSED_Hull01",
+      "XM1302_Hull01",
+      "XM1302_LV_Hull01",
+      "XM1A3_Hull01",
+      "XM1_Hull01",
+      "XM2001-Crusader_Hull01",
+      "XM247_Hull01",
+      "XM800T_Hull01",
+      "XM8_Hull01"
+    ]
+  },
+  {
+    "id": "russia",
+    "name": "俄罗斯",
+    "vehicles": [
+      "BKM-1_Hull01",
+      "BMD-2M_Hull01",
+      "BMD-4_Hull01",
+      "BMP-1AM_Hull01",
+      "BMP-2M_Hull01",
+      "BMP-3M-Drag125_Hull01",
+      "BMP-3M_Hull01",
+      "BMP-Kurganets-25_Hull01",
+      "BMPT-2017_Hull01",
+      "BMPT-2025_Hull01",
+      "BMPT-72-BTN_Hull01",
+      "BMPT-72_Hull01",
+      "BMPT-Proto_Hull01",
+      "BMPT_Hull01",
+      "BTR-82A_Hull01",
+      "Derivatsiya-2S38_Hull01",
+      "Khrizantema-9P157-2_Hull01",
+      "Kornet-D1_Hull01",
+      "KornetEM_Hull01",
+      "Msta-S_Hull01",
+      "Object195_Hull01",
+      "Object640-NoSkin_Hull01",
+      "Object787_Hull01",
+      "Pantsir-S1_Hull01",
+      "Sprut-SD-2S25_Hull01",
+      "T-14-152_Hull01",
+      "T-14-BTN_Hull01",
+      "T-14_Hull01",
+      "T-15-Kinzhal_Hull01",
+      "T-15_Hull01",
+      "T-72B3-NoSkin_Hull01",
+      "T-80BVM_Hull01",
+      "T-80UM_Hull01",
+      "T-90-Burlak_Hull01",
+      "T-90A_Hull01",
+      "T-90M-Proryv_Hull01",
+      "T-90MS-BTN_Hull01",
+      "T-90MS_Hull01",
+      "T-90_Hull01",
+      "TOS-1M_Hull01",
+      "Taifun-VDV_Hull01"
+    ]
+  },
+  {
+    "id": "china",
+    "name": "中国",
+    "vehicles": [
+      "AFT-10_Hull01",
+      "PLZ-05_Hull01",
+      "PLZ-89_Hull01",
+      "PTL02_Hull01",
+      "PTZ-89_Hull01",
+      "QN-506_Hull01",
+      "ST1_Hull01",
+      "Type100-CSV_Hull01",
+      "Type59-IIA_Hull01",
+      "Type59_Hull01",
+      "Type625E_Hull01",
+      "Type69_Hull01",
+      "Type79_Hull01",
+      "Type80-II_Hull01",
+      "Type85-IIM_Hull01",
+      "Type90-II_Hull01",
+      "Type96A_Hull01",
+      "Type96B_Hull01",
+      "Type96_Hull01",
+      "Type98G_Hull01",
+      "Type9910_Hull01",
+      "Type99A2-140_Hull01",
+      "Type99A2-BTN_Hull01",
+      "Type99A2_Hull01",
+      "Type99A_Hull01",
+      "Type99B_Hull01",
+      "VN-17_Hull01",
+      "VN20_Hull01",
+      "VT-4_Hull01",
+      "VT-5_Hull01",
+      "WZ-1224_Hull01",
+      "WZ-501_Hull01",
+      "ZBD-04A_Hull01",
+      "ZBD-100_Hull01",
+      "ZBL-09_Hull01",
+      "ZTL-11_Hull01",
+      "ZTQ-15_Hull01",
+      "ZTZ-100_Hull01",
+      "ZTZ-20_Hull01",
+      "ZTZ-99B_Hull01"
+    ]
+  },
+  {
+    "id": "ussr",
+    "name": "苏联",
+    "vehicles": [
+      "Akatsiya2S3_Hull01",
+      "BMD-1P_Hull01",
+      "BMD-1_Hull01",
+      "BMD-2_Hull01",
+      "BMP-1P_Hull01",
+      "BMP-1_Hull01",
+      "BMP-2_Hull01",
+      "BMP-3_Hull01",
+      "Gvosdika2S1_Hull01",
+      "IS-7_Hull01",
+      "IT-1_Hull01",
+      "Object120_Hull01",
+      "Object187_Hull01",
+      "Object225_Hull01",
+      "Object279-Victory_Hull01",
+      "Object279_Hull01",
+      "Object287_Hull01",
+      "Object292_Hull01",
+      "Object430_Hull01",
+      "Object490_Hull01",
+      "PT-76_Hull01",
+      "PT-85_Hull01",
+      "T-55M1_Hull01",
+      "T-55_Hull01",
+      "T-62M_Hull01",
+      "T-62_Hull01",
+      "T-64A_Hull01",
+      "T-64_Hull01",
+      "T-72A_Hull01",
+      "T-72B_Hull01",
+      "T-72M1_Hull01",
+      "T-72Ural_Hull01",
+      "T-80B_Hull01",
+      "T-80U_Hull01",
+      "T-80_Hull01",
+      "ZSU-23-4-Shilka_Hull01",
+      "Zhalo-S-2S14_Hull01"
+    ]
+  },
+  {
+    "id": "uk",
+    "name": "英国",
+    "vehicles": [
+      "AS-90_Hull01",
+      "Ajax_Hull01",
+      "Centurion-AVRE_Hull01",
+      "Centurion-MK11_Hull01",
+      "Challenger1_Hull01",
+      "Challenger2-140_Hull01",
+      "Challenger2-BTN_Hull01",
+      "Challenger2-SFII_Hull01",
+      "Challenger2_Hull01",
+      "FV101-90_Hull01",
+      "FV101_Hull01",
+      "FV107_Hull01",
+      "FV4201-800_Hull01",
+      "FV4201-Mk11_Hull01",
+      "FV4201-Mk2_Hull01",
+      "FV4201-Mk6-Promo_Hull01",
+      "FV4201_Hull01",
+      "FV433Abbot-Mk2_Hull01",
+      "FV433Abbot_Hull01",
+      "FV438_Hull01",
+      "FV510_Hull01",
+      "FV721_Hull01",
+      "Sabre_Hull01",
+      "VickersMk7_Hull01",
+      "VickersVFM5_Hull01"
+    ]
+  },
+  {
+    "id": "germany",
+    "name": "德国",
+    "vehicles": [
+      "Begleitpanzer57_Hull01",
+      "Boxer-CRV_Hull01",
+      "Boxer-Tracked_Hull01",
+      "EMBT_Hull01",
+      "Gepard_Hull01",
+      "KF41_Hull01",
+      "KF51-Panther_Hull01",
+      "Kampfpanzer70_Hull01",
+      "Leopard1A5_Hull01",
+      "Leopard1_Hull01",
+      "Leopard2A4Evo_Hull01",
+      "Leopard2A4Revo_Hull01",
+      "Leopard2A5_Hull01",
+      "Leopard2A6-BTN_Hull01",
+      "Leopard2A6_Hull01",
+      "Leopard2A7-140_Hull01",
+      "Leopard2A7DK_Hull01",
+      "Leopard2AV_Hull01",
+      "Leopard2_Hull01",
+      "LynxSkyranger_Hull01",
+      "Marder-2-IFV_Hull01",
+      "Puma_Hull01",
+      "PzH2000_Hull01",
+      "Wiesel1-HOT_Hull01",
+      "Wiesel1_Hull01"
+    ]
+  },
+  {
+    "id": "france",
+    "name": "法国",
+    "vehicles": [
+      "AMX-10P-PAC90_Hull01",
+      "AMX-10RCR_Hull01",
+      "AMX-13-DCA_Hull01",
+      "AMX-30B2-Brenus_Hull01",
+      "AMX-30B2_Hull01",
+      "AMX-40_Hull01",
+      "AMX-50_Hull01",
+      "CRAB_Hull01",
+      "EBRC-Jaguar_Hull01",
+      "ERC90-F4_Hull01",
+      "Leclerc-AZUR_Hull01",
+      "Leclerc-Proto_Hull01",
+      "Leclerc-T40_Hull01",
+      "Leclerc-Termi_Hull01",
+      "Sphinx_Hull01",
+      "VBL-TOW_Hull01",
+      "VBLSWB_Hull01",
+      "VBR_Hull01",
+      "VCAC-Mephisto_Hull01"
+    ]
+  },
+  {
+    "id": "israel",
+    "name": "以色列",
+    "vehicles": [
+      "M-50_Hull01",
+      "M-51_Hull01",
+      "M-60T-Sabra_Hull01",
+      "Magach-5_Hull01",
+      "Magach-6B_Hull01",
+      "Magach-7A_Hull01",
+      "Magach-7C_Hull01",
+      "Merkava-IIB_Hull01",
+      "Merkava-IIC_Hull01",
+      "Merkava-III_Hull01",
+      "Merkava-IVM_Hull01",
+      "Merkava-IV_Hull01",
+      "Merkava-I_Hull01",
+      "Namer-IFV_Hull01",
+      "Pereh_Hull01",
+      "ShotKalDalet_Hull01",
+      "Tiran6_Hull01"
+    ]
+  },
+  {
+    "id": "italy",
+    "name": "意大利",
+    "vehicles": [
+      "B1Centauro120_Hull01",
+      "B1Centauro155_Hull01",
+      "B1Centauro_Hull01",
+      "B1Draco_Hull01",
+      "C13-TUA_Hull01",
+      "C1_Hull01",
+      "Centauro-2_Hull01",
+      "OF-40_Hull01",
+      "Otomatic_Hull01",
+      "Palmaria_Hull01"
+    ]
+  },
+  {
+    "id": "poland",
+    "name": "波兰",
+    "vehicles": [
+      "BWP-1_Hull01",
+      "BWP-2000_Hull01",
+      "Borsuk-IFV_Hull01",
+      "KTO-Rosomak-M1_Hull01",
+      "KTO-Rosomak_Hull01",
+      "PL-01_Hull01",
+      "T-72-Wilk_Hull01",
+      "WPB-Anders_Hull01",
+      "Wilk-XC-8_Hull01",
+      "Wilk_Hull01"
+    ]
+  },
+  {
+    "id": "southkorea",
+    "name": "韩国",
+    "vehicles": [
+      "AS21_Hull01",
+      "K-153_Hull01",
+      "K1A1_Hull01",
+      "K2-BlackPanther_Hull01",
+      "K21-XC-8_Hull01",
+      "K21_Hull01",
+      "KNIFV-NLOS_Hull01",
+      "XK3_Hull01"
+    ]
+  },
+  {
+    "id": "ukraine",
+    "name": "乌克兰",
+    "vehicles": [
+      "BM-Oplot_Hull01",
+      "BMT-72-140_Hull01",
+      "FV101-Kastet_Hull01",
+      "Strela-10_Hull01",
+      "T-64BV-2022-2023_Hull01",
+      "T-64BV_Hull01"
+    ]
+  },
+  {
+    "id": "japan",
+    "name": "日本",
+    "vehicles": [
+      "Type10_Hull01",
+      "Type16-MCV_Hull01",
+      "Type74_Hull01",
+      "Type89_Hull01",
+      "Type90_Hull01"
+    ]
+  },
+  {
+    "id": "sweden",
+    "name": "瑞典",
+    "vehicles": [
+      "CV90-Mk4_Hull01",
+      "CV90105-TML_Hull01",
+      "CV90120-Ghost_Hull01",
+      "Stridsvagn2000_Hull01",
+      "Strv-122_Hull01"
+    ]
+  },
+  {
+    "id": "czech",
+    "name": "捷克",
+    "vehicles": [
+      "BVP-M2_Hull01",
+      "T-72M4-CZ_Hull01",
+      "ZUBR-PSP_Hull01"
+    ]
+  },
+  {
+    "id": "northkorea",
+    "name": "朝鲜",
+    "vehicles": [
+      "Bulsae-6_Hull01",
+      "M2020_Hull01",
+      "Seongun-915_Hull01"
+    ]
+  },
+  {
+    "id": "switzerland",
+    "name": "瑞士",
+    "vehicles": [
+      "Leopard2-Pz87-140_Hull01",
+      "Taifun_Hull01"
+    ]
+  },
+  {
+    "id": "jordan",
+    "name": "约旦",
+    "vehicles": [
+      "Al-Hussein_Hull01",
+      "Challenger1-Falc_Hull01"
+    ]
+  },
+  {
+    "id": "czechoslovakia",
+    "name": "捷克斯洛伐克",
+    "vehicles": [
+      "OA-82-Jarmila-2_Hull01",
+      "OT-65A_Hull01"
+    ]
+  },
+  {
+    "id": "southafrica",
+    "name": "南非",
+    "vehicles": [
+      "Olifant-Mk2_Hull01",
+      "Rooikat76_Hull01"
+    ]
+  },
+  {
+    "id": "brazil",
+    "name": "巴西",
+    "vehicles": [
+      "EE-18-Sucuri-II_Hull01",
+      "EE-T1-Osorio_Hull01"
+    ]
+  },
+  {
+    "id": "indonesia",
+    "name": "印度尼西亚",
+    "vehicles": [
+      "Harimau_Hull01",
+      "SBS-Pindad_Hull01"
+    ]
+  },
+  {
+    "id": "slovakia",
+    "name": "斯洛伐克",
+    "vehicles": [
+      "OT-64Cobra_Hull01"
+    ]
+  },
+  {
+    "id": "norway",
+    "name": "挪威",
+    "vehicles": [
+      "NM-142_Hull01"
+    ]
+  },
+  {
+    "id": "austria",
+    "name": "奥地利",
+    "vehicles": [
+      "ASCOD-LT-105_Hull01"
+    ]
+  },
+  {
+    "id": "iraq",
+    "name": "伊拉克",
+    "vehicles": [
+      "T-55-Enigma_Hull01"
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "土耳其",
+    "vehicles": [
+      "Altay_Hull01"
+    ]
+  },
+  {
+    "id": "yugoslavia",
+    "name": "南斯拉夫",
+    "vehicles": [
+      "BVP-M-80A_Hull01"
+    ]
+  },
+  {
+    "id": "croatia",
+    "name": "克罗地亚",
+    "vehicles": [
+      "M-95-Degman_Hull01"
+    ]
+  },
+  {
+    "id": "singapore",
+    "name": "新加坡",
+    "vehicles": [
+      "NGAFV_Hull01"
+    ]
+  },
+  {
+    "id": "belarus",
+    "name": "白俄罗斯",
+    "vehicles": [
+      "BM-2T-Stalker_Hull01"
+    ]
+  },
+  {
+    "id": "argentina",
+    "name": "阿根廷",
+    "vehicles": [
+      "TAM2-IP_Hull01"
+    ]
+  },
+  {
+    "id": "romania",
+    "name": "罗马尼亚",
+    "vehicles": [
+      "TR-85M1_Hull01"
+    ]
+  },
+  {
+    "id": "india",
+    "name": "印度",
+    "vehicles": [
+      "Arjun_Hull01"
+    ]
+  },
+  {
+    "id": "belgium",
+    "name": "比利时",
+    "vehicles": [
+      "Leopard-Cockerill_Hull01"
+    ]
+  }
+]

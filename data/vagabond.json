@@ -1,0 +1,502 @@
+{
+ "nodes": {
+  "2": {
+   "name": "randomSpawner",
+   "parent": 1,
+   "count": [
+    5.0,
+    0.8
+   ],
+   "life": [
+    5.0,
+    0.6
+   ]
+  },
+  "3": {
+   "name": "lightningTubeBlueMeshes",
+   "parent": 2,
+   "count": [
+    2.0,
+    0.0
+   ],
+   "life": [
+    0.2,
+    0.0
+   ],
+   "material": "Materials/effects/ParticlesAdvancedMats/technicalNtest/BP6_tubesLightning",
+   "alpha": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     17,
+     255,
+     193,
+     193
+    ],
+    [
+     62,
+     0,
+     0,
+     0
+    ],
+    [
+     136,
+     0,
+     63,
+     63
+    ],
+    [
+     204,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "emit": 1.0
+  },
+  "4": {
+   "name": "lightningPos",
+   "parent": 2,
+   "count": [
+    1.0,
+    0.0
+   ],
+   "life": [
+    0.5,
+    0.0
+   ]
+  },
+  "5": {
+   "name": "lightningMaker",
+   "parent": 4,
+   "count": [
+    2.0,
+    0.6
+   ],
+   "life": [
+    0.15,
+    0.0
+   ]
+  },
+  "6": {
+   "name": "lightning",
+   "parent": 5,
+   "count": [
+    8.0,
+    0.0
+   ],
+   "life": [
+    0.15,
+    0.0
+   ],
+   "color": [
+    50,
+    105,
+    253
+   ],
+   "emit": 15.0,
+   "texture": "textures/effects/electricity/linearlightningsadd.dds",
+   "size": [
+    0.1,
+    0.0
+   ],
+   "alpha": [
+    [
+     0,
+     255,
+     63,
+     63
+    ],
+    [
+     50,
+     0,
+     0,
+     0
+    ],
+    [
+     136,
+     0,
+     63,
+     63
+    ],
+    [
+     183,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "frequency": 0.25,
+   "noise": [
+    0.2,
+    15.0,
+    0.55
+   ],
+   "clip": 0.3
+  },
+  "7": {
+   "name": "secondaryBeamsMaker",
+   "parent": 6,
+   "count": [
+    1.0,
+    1.0
+   ],
+   "life": [
+    0.1,
+    0.0
+   ]
+  },
+  "8": {
+   "name": "lightning",
+   "parent": 7,
+   "count": [
+    3.0,
+    0.0
+   ],
+   "life": [
+    0.08,
+    0.0
+   ],
+   "color": [
+    50,
+    105,
+    253
+   ],
+   "emit": 3.0,
+   "texture": "textures/effects/electricity/linearlightningsadd.dds",
+   "size": [
+    0.05,
+    0.0
+   ],
+   "alpha": [
+    [
+     0,
+     255,
+     193,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "target": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "frequency": 0.25,
+   "noise": [
+    0.2,
+    15.0,
+    0.12
+   ],
+   "clip": 0.3
+  },
+  "9": {
+   "name": "lamp",
+   "parent": 2,
+   "count": [
+    1.0,
+    0.0
+   ],
+   "life": [
+    0.22,
+    0.3
+   ],
+   "color": [
+    47,
+    165,
+    255
+   ],
+   "texture": "textures/effects/techicalntest/fingerdir.dds",
+   "size": [
+    0.1,
+    0.0
+   ],
+   "radius": [
+    2.0,
+    0.35
+   ],
+   "intensity": 100.0,
+   "light": [
+    [
+     0,
+     255,
+     193,
+     193
+    ],
+    [
+     53,
+     0,
+     0,
+     0
+    ],
+    [
+     120,
+     0,
+     193,
+     63
+    ],
+    [
+     177,
+     255,
+     63,
+     63
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "opacity": 0.0
+  },
+  "10": {
+   "name": "sparkMakerMeshes",
+   "parent": 2,
+   "count": [
+    2.0,
+    0.0
+   ],
+   "life": [
+    0.2,
+    0.0
+   ],
+   "material": "Materials/effects/ParticlesAdvancedMats/technicalNtest/BP6_tubesLightning",
+   "alpha": [
+    [
+     0,
+     0,
+     63,
+     63
+    ],
+    [
+     17,
+     255,
+     193,
+     193
+    ],
+    [
+     62,
+     0,
+     0,
+     0
+    ],
+    [
+     136,
+     0,
+     63,
+     63
+    ],
+    [
+     204,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "emit": 1.0
+  },
+  "11": {
+   "name": "blueSparks",
+   "parent": 10,
+   "count": [
+    25.0,
+    0.0
+   ],
+   "life": [
+    0.2,
+    0.6
+   ],
+   "color": [
+    23,
+    52,
+    253
+   ],
+   "emit": 15.0,
+   "texture": "textures/effects/kepshreds.dds",
+   "size": [
+    0.013,
+    0.5
+   ],
+   "alpha": [
+    [
+     0,
+     255,
+     63,
+     193
+    ],
+    [
+     255,
+     0
+    ]
+   ],
+   "stretch": 0.02,
+   "speed": 7.0
+  }
+ },
+ "period": 20,
+ "vehicles": {
+  "Object195_Hull01": {
+   "key": "_base",
+   "skin": "Object195_BattlePass06_Skin_Bundle",
+   "effect": "OH_Vehicles_Generic.SkinVFX.BP6_EngineExhaustElectroBursts",
+   "helper": "driverEnterPos",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ],
+   "origin": [
+    -0.92,
+    -4.05,
+    1.98
+   ],
+   "target": [
+    1.1,
+    -0.1,
+    0.0
+   ],
+   "lamp": [
+    -0.5,
+    -4.1,
+    2.1
+   ],
+   "lampEmissive": 0.0,
+   "tubes": "objects/effects/particlesadvanced/bp6_tubes_lightningplaces.cgf",
+   "sparkSource": "objects/effects/particlesadvanced/bp6_tubes_sparkmakers.cgf",
+   "sparkSurface": true
+  },
+  "Msta-S_Hull01": {
+   "key": "_msta",
+   "skin": "Msta-S_BattlePass06_Skin_Bundle",
+   "effect": "OH_Vehicles_Generic.SkinVFX.BP6_EngineExhaustElectroBursts_msta",
+   "helper": "driverEnterPos",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ],
+   "origin": [
+    -0.8,
+    -3.8,
+    1.6
+   ],
+   "target": [
+    1.6,
+    0.0,
+    0.0
+   ],
+   "lamp": [
+    0.0,
+    -3.8,
+    2.1
+   ],
+   "lampEmissive": 0.0,
+   "tubes": "objects/effects/particlesadvanced/bp6/bp6_msta_lightningtubemesh.cgf",
+   "sparkSource": "objects/effects/particlesadvanced/bp6/bp6_msta_sparkmakers.cgf",
+   "sparkSurface": true
+  },
+  "BMP-Kurganets-25_Hull01": {
+   "key": "_kurgan",
+   "skin": "BMP-Kurganets-25_BattlePass06_Skin_Bundle",
+   "effect": "OH_Vehicles_Generic.SkinVFX.BP6_EngineExhaustElectroBursts_kurgan",
+   "helper": "driverEnterPos",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ],
+   "origin": [
+    1.75,
+    1.15,
+    2.36
+   ],
+   "target": [
+    0.1,
+    0.72,
+    0.0
+   ],
+   "lamp": [
+    1.8,
+    1.6,
+    2.5
+   ],
+   "lampEmissive": 0.0,
+   "tubes": "objects/effects/particlesadvanced/bp6/bp6_kurgan_lightningtubemeshes.cgf",
+   "sparkSource": "objects/effects/particlesadvanced/bp6/bp6_kurgan_sparkmakers.cgf",
+   "sparkSurface": false
+  },
+  "Khrizantema-9P157-2_Hull01": {
+   "key": "_khrizantema",
+   "skin": "Khrizantema-9P157-2_BattlePass06_Skin_Bundle",
+   "effect": "OH_Vehicles_Generic.SkinVFX.BP6_EngineExhaustElectroBursts_khrizantema",
+   "helper": "driverEnterPos",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ],
+   "origin": [
+    1.7,
+    -2.55,
+    2.3
+   ],
+   "target": [
+    0.0,
+    0.65,
+    -0.1
+   ],
+   "lamp": [
+    1.7,
+    -2.2,
+    2.3
+   ],
+   "lampEmissive": 10.0,
+   "tubes": "objects/effects/particlesadvanced/bp6/bp6_khrizantema_lightningtubesmesh.cgf",
+   "sparkSource": "objects/effects/particlesadvanced/bp6/bp6_khrizantema_sparkmakers.cgf",
+   "sparkSurface": false
+  },
+  "ZSU-23-4-Shilka_Hull01": {
+   "key": "_shilk",
+   "skin": "ZSU-23-4-Shilka_BattlePass06_Skin_Bundle",
+   "effect": "OH_Vehicles_Generic.SkinVFX.BP6_EngineExhaustElectroBursts_shilk",
+   "helper": "driverEnterPos",
+   "speed": [
+    0.0,
+    0.05000000074505806
+   ],
+   "origin": [
+    -0.8,
+    -3.13,
+    1.62
+   ],
+   "target": [
+    1.1,
+    0.0,
+    0.0
+   ],
+   "lamp": [
+    0.0,
+    -3.1,
+    1.8
+   ],
+   "lampEmissive": 0.0,
+   "tubes": "objects/effects/particlesadvanced/bp6/bp6_shilk_lightningtubemesh.cgf",
+   "sparkSource": "objects/effects/particlesadvanced/bp6/bp6_shilk_sparkmakers.cgf",
+   "sparkSurface": true
+  }
+ }
+}

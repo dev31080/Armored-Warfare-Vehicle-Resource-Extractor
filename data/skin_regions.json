@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "scope": "The 62 skins reviewed on 2026-12-11 and ZTQ-15 Awakening confirmed on 2026-12-30.",
+  "evidence": "User-confirmed availability for each listed vehicle and skin pair only.",
+  "selection_policy": "Informational only; no changes to geometry classification, source disabled flags, ownership or extraction.",
+  "records": [
+    {
+      "vehicle_tag": "Leopard2A5_Hull01",
+      "vehicle_name": "Leopard 2A5",
+      "skin_tag": "Leopard2A5_Oktoberfest_Skin_Bundle",
+      "skin_name": "Oktoberfest",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-72Ural_Hull01",
+      "vehicle_name": "T-72 Ural",
+      "skin_tag": "T-72Ural_Victory_Skin_Bundle",
+      "skin_name": "Victory",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Challenger1_Hull01",
+      "vehicle_name": "FV4030/4 Challenger 1",
+      "skin_tag": "Challenger1_Wlf_Skin_Bundle",
+      "skin_name": "Wolf",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-64A_Hull01",
+      "vehicle_name": "T-64A Mod.1976",
+      "skin_tag": "T-64A_Promo_Skin_Bundle",
+      "skin_name": "Hunter",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "M2Bradley_Hull01",
+      "vehicle_name": "Bradley Fighting Vehicle",
+      "skin_tag": "M2Bradley_S05-AtlanticFrontier_Skin_Bundle",
+      "skin_name": "Sentinel",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "LAV-150-90_Hull01",
+      "vehicle_name": "LAV-150 90",
+      "skin_tag": "LAV-150-90_XBX_Skin_Bundle",
+      "skin_name": "Exterminator",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Stingray2_Hull01",
+      "vehicle_name": "Stingray 2",
+      "skin_tag": "Stingray2_S05-AtlanticFrontier_Skin_Bundle",
+      "skin_name": "Sentinel",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "B1Centauro120_Hull01",
+      "vehicle_name": "B1 Centauro 120",
+      "skin_tag": "B1Centauro120_Wlf_Skin_Bundle",
+      "skin_name": "Wolf",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "B1Centauro120_Hull01",
+      "vehicle_name": "B1 Centauro 120",
+      "skin_tag": "B1Centauro120_S04-Moscow_Skin_Bundle",
+      "skin_name": "Beast",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "PL-01_Hull01",
+      "vehicle_name": "PL-01",
+      "skin_tag": "PL-01_PLID2019_Skin_Bundle",
+      "skin_name": "Strong",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "PL-01_Hull01",
+      "vehicle_name": "PL-01",
+      "skin_tag": "PL-01_MidAutumn2021_Skin_Bundle",
+      "skin_name": "Galactic Guard",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "PL-01_Hull01",
+      "vehicle_name": "PL-01",
+      "skin_tag": "PL-01_CN2024_Skin_Bundle",
+      "skin_name": "Marathon",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-72A_Hull01",
+      "vehicle_name": "T-72A",
+      "skin_tag": "T-72A_PromoOtr_Skin_Bundle",
+      "skin_name": "Ash",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-72A_Hull01",
+      "vehicle_name": "T-72A",
+      "skin_tag": "T-72A_Snow_Skin_Bundle",
+      "skin_name": "Ice",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-72A_Hull01",
+      "vehicle_name": "T-72A",
+      "skin_tag": "T-72A_RUAN18_Skin_Bundle",
+      "skin_name": "Combat Ace",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "B1Draco_Hull01",
+      "vehicle_name": "B1 Draco",
+      "skin_tag": "B1Draco_BF2019_Skin_Bundle",
+      "skin_name": "Eraser",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "M8_Hull01",
+      "vehicle_name": "M8-120 Thunderbolt II",
+      "skin_tag": "M8_BF2019_Skin_Bundle",
+      "skin_name": "Eraser",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Leopard2A7-140_Hull01",
+      "vehicle_name": "Leopard 2AX",
+      "skin_tag": "Leopard2A7-140_RedGold_Skin_Bundle",
+      "skin_name": "Red Gold",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Sphinx_Hull01",
+      "vehicle_name": "SPHINX",
+      "skin_tag": "Sphinx_DragonBoatFest_Skin_Bundle",
+      "skin_name": "Zombie Hunter",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-15_Hull01",
+      "vehicle_name": "T-15 Armata",
+      "skin_tag": "T-15_Ash-Warbear_Skin_Bundle",
+      "skin_name": "Ash Warbear",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Challenger2-140_Hull01",
+      "vehicle_name": "Challenger 2 ATDU",
+      "skin_tag": "Challenger2-140_S04-Moscow_Skin_Bundle",
+      "skin_name": "Beast",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Sabre_Hull01",
+      "vehicle_name": "Sabre",
+      "skin_tag": "Sabre_Razer_Skin_Bundle",
+      "skin_name": "Razer",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "VBL-TOW_Hull01",
+      "vehicle_name": "VBL",
+      "skin_tag": "VBL-TOW_QSS_Skin_Bundle",
+      "skin_name": "Acid",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Type98G_Hull01",
+      "vehicle_name": "Type 99",
+      "skin_tag": "Type98G_Type99A-PLA-EU_Skin_Bundle",
+      "skin_name": "People's Liberation Army Type 99",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Type99A2_Hull01",
+      "vehicle_name": "Type 99A2",
+      "skin_tag": "Type99A2_GongchenEU_Skin_Bundle",
+      "skin_name": "Gongchen",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Type99A2-140_Hull01",
+      "vehicle_name": "Type 99A2-140",
+      "skin_tag": "Type99A2-140_PixelPrincess_Skin_Bundle",
+      "skin_name": "Pixel Princess",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-72B3-NoSkin_Hull01",
+      "vehicle_name": "T-72B3",
+      "skin_tag": "T-72B3-NoSkin_Rainforest22CN_Skin_Bundle",
+      "skin_name": "Jungle King",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "VT-4_Hull01",
+      "vehicle_name": "VT4",
+      "skin_tag": "VT-4_CNND2021_Skin_Bundle",
+      "skin_name": "Wusheng",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Magach-6B_Hull01",
+      "vehicle_name": "Magach 6B Gal Batash",
+      "skin_tag": "Magach-6B_SummerStart_Skin_Bundle",
+      "skin_name": "Fahrenheit",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Leclerc-AZUR_Hull01",
+      "vehicle_name": "Leclerc",
+      "skin_tag": "Leclerc-AZUR_BF2019_Skin_Bundle",
+      "skin_name": "Eraser",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "VCAC-Mephisto_Hull01",
+      "vehicle_name": "VCAC Mephisto",
+      "skin_tag": "VCAC-Mephisto_HLW_Skin_Bundle",
+      "skin_name": "Magic",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T249_Hull01",
+      "vehicle_name": "T249 Vigilante",
+      "skin_tag": "T249_GunslingerCN_Skin_Bundle",
+      "skin_name": "Gunslinger",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "RST-V-Shadow_Hull01",
+      "vehicle_name": "RST-V Shadow",
+      "skin_tag": "RST-V-Shadow_Qixi_Skin_Bundle",
+      "skin_name": "Unreality",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "K-153_Hull01",
+      "vehicle_name": "K-153C Raybolt",
+      "skin_tag": "K-153_CNAA2021_Skin_Bundle",
+      "skin_name": "Awakening",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "K-153_Hull01",
+      "vehicle_name": "K-153C Raybolt",
+      "skin_tag": "K-153_ChildrensDay2021_Skin_Bundle",
+      "skin_name": "Rubber Duck",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "ZTQ-15_Hull01",
+      "vehicle_name": "ZTQ-15",
+      "skin_tag": "ZTQ-15_CNAA2021_Skin_Bundle",
+      "skin_name": "Awakening",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-30"
+    },
+    {
+      "vehicle_tag": "ZTQ-15_Hull01",
+      "vehicle_name": "ZTQ-15",
+      "skin_tag": "ZTQ-15_CNAA2021CN_Skin_Bundle",
+      "skin_name": "Electra",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Object195_Hull01",
+      "vehicle_name": "Object 195",
+      "skin_tag": "Object195_PvP_Season10_Skin_Bundle",
+      "skin_name": "Firepower",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Challenger2-SFII_Hull01",
+      "vehicle_name": "Challenger 2 Streetfighter II",
+      "skin_tag": "Challenger2-SFII_CamoNet_Skin_Bundle",
+      "skin_name": "Super Streetfighter",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Stridsvagn2000_Hull01",
+      "vehicle_name": "Stridsvagn 2000",
+      "skin_tag": "Stridsvagn2000_CrazyClown_Skin_Bundle",
+      "skin_name": "Joker",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Namer-IFV_Hull01",
+      "vehicle_name": "Namer IFV",
+      "skin_tag": "Namer-IFV-PvP-S9_Skin_Bundle",
+      "skin_name": "Summer Sweetheart",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Type99B_Hull01",
+      "vehicle_name": "Type 99B",
+      "skin_tag": "Type99B_JadeRabbit_Skin_Bundle",
+      "skin_name": "Jade Rabbit",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "ZTL-11_Hull01",
+      "vehicle_name": "ZTL-11",
+      "skin_tag": "ZTL-11_PvP_S8CN_Skin_Bundle",
+      "skin_name": "Gamer",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "ZTZ-20_Hull01",
+      "vehicle_name": "ZTZ-20",
+      "skin_tag": "ZTZ-20_SP22CN_Skin_Bundle",
+      "skin_name": "War Rabbit",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "ZTZ-20_Hull01",
+      "vehicle_name": "ZTZ-20",
+      "skin_tag": "ZTZ-20_MechaGirl_Skin_Bundle",
+      "skin_name": "Mecha Girl",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "ZTZ-20_Hull01",
+      "vehicle_name": "ZTZ-20",
+      "skin_tag": "ZTZ-20_TJ101_Skin_Bundle",
+      "skin_name": "Veteran",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Otomatic_Hull01",
+      "vehicle_name": "Otomatic",
+      "skin_tag": "Otomatic_Candy-Party_Skin_Bundle",
+      "skin_name": "Candymatic",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "TOS-1M_Hull01",
+      "vehicle_name": "TOS-1M Buratino",
+      "skin_tag": "TOS-1M_PunkGirl_Skin_Bundle",
+      "skin_name": "Punk Girl",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "TOS-1M_Hull01",
+      "vehicle_name": "TOS-1M Buratino",
+      "skin_tag": "TOS-1M_Koshmar_Skin_Bundle",
+      "skin_name": "Koshmar",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Object292_Hull01",
+      "vehicle_name": "Object 292",
+      "skin_tag": "Object292_Gzhel_Skin_Bundle",
+      "skin_name": "Gzhel",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Abrams-X_Hull01",
+      "vehicle_name": "AbramsX",
+      "skin_tag": "Abrams-X_LionDance_Skin_Bundle",
+      "skin_name": "Lion",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Abrams-X_Hull01",
+      "vehicle_name": "AbramsX",
+      "skin_tag": "Abrams-X_WarSmoke_Skin_Bundle",
+      "skin_name": "War Smoke",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "KF51-Panther_Hull01",
+      "vehicle_name": "KF51 Panther",
+      "skin_tag": "KF51-Panther_CN_7th_PA_Skin_Bundle",
+      "skin_name": "Violet Panther",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Boxer-Tracked_Hull01",
+      "vehicle_name": "Boxer RIWP",
+      "skin_tag": "Boxer-TRK_Apocalyptic-Survivors_Skin_Bundle",
+      "skin_name": "Apocalypse",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Boxer-Tracked_Hull01",
+      "vehicle_name": "Boxer RIWP",
+      "skin_tag": "Boxer-TRK_D0UBLE7GIRL_Skin_Bundle",
+      "skin_name": "Double G Cup",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "KF41_Hull01",
+      "vehicle_name": "KF41 Lynx Prototype",
+      "skin_tag": "KF41_Rua_Leocat_Skin_Bundle",
+      "skin_name": "Leocat",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-80BVM_Hull01",
+      "vehicle_name": "T-80BVM",
+      "skin_tag": "T-80BVM_Greshnik_Skin_Bundle",
+      "skin_name": "Greshnik",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Ajax_Hull01",
+      "vehicle_name": "Ajax",
+      "skin_tag": "Ajax_FantasyLand_Skin_Bundle",
+      "skin_name": "Fantasy Land",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-90M-Proryv_Hull01",
+      "vehicle_name": "T-90M Proryv",
+      "skin_tag": "T-90M-Proryv_PowerWarrior_Skin_Bundle",
+      "skin_name": "Power Warrior",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "T-90M-Proryv_Hull01",
+      "vehicle_name": "T-90M Proryv",
+      "skin_tag": "T-90M-Proryv_Liberator_Skin_Bundle",
+      "skin_name": "Liberator",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "XK3_Hull01",
+      "vehicle_name": "XK3",
+      "skin_tag": "XK3_TigerClaws_Skin_Bundle",
+      "skin_name": "Tiger Claw",
+      "region_code": "cn_only",
+      "label": "国服专属",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "XM1302_Hull01",
+      "vehicle_name": "XM1302",
+      "skin_tag": "XM1302_Drifter_Skin_Bundle",
+      "skin_name": "Drifter",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    },
+    {
+      "vehicle_tag": "Pantsir-S1_Hull01",
+      "vehicle_name": "72V6 Pantsir-S1",
+      "skin_tag": "Pantsir-S1_Belarusian_PantsirS1_Skin_Bundle",
+      "skin_name": "Belarusian Pantsir",
+      "region_code": "eu_cn",
+      "label": "欧服／国服共有",
+      "evidence_type": "user_confirmation",
+      "confirmed_on": "2026-12-11"
+    }
+  ]
+}

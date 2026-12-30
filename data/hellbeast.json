@@ -1,0 +1,692 @@
+{
+  "prefix": "OH_Vehicles_Generic.SkinVFX.LeclercSalamander_",
+  "helpers": {
+    "TurretFire": {
+      "helper": "shelleject02",
+      "speed_range": [
+        0.0,
+        0.1599999964237213
+      ],
+      "matrix": [
+        0.9999361038208008,
+        -0.000488511985167861,
+        0.011294667609035969,
+        3.841705620288849e-09,
+        0.011305227875709534,
+        0.043208397924900055,
+        -0.9990020990371704,
+        -1.6689558029174805,
+        0.0,
+        0.9990659356117249,
+        0.043211158365011215,
+        1.0088982582092285
+      ],
+      "bone": "Turret",
+      "parentTM": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.001069946214556694
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.4339357018470764
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.529371738433838
+        ]
+      ],
+      "max_basis_error": 1.0674772904506469e-07,
+      "position_error_m": 3.8917159570799486e-05,
+      "xml": {
+        "comment": "from hull",
+        "name": "shelleject02",
+        "position": "0.00106995,-1.23502,2.53827",
+        "usePartPos": "",
+        "useLocalPos": "0",
+        "direction": "-4.88512e-006,0.000432084,0.00999066",
+        "part": "turret",
+        "id": "",
+        "joint": ""
+      }
+    },
+    "HullFire": {
+      "helper": "shelleject01",
+      "speed_range": [
+        0.0,
+        0.1599999964237213
+      ],
+      "matrix": [
+        0.9999885559082031,
+        -0.0002005361020565033,
+        0.004783657379448414,
+        0.0,
+        0.004787858575582504,
+        0.04188381880521774,
+        -0.9991110563278198,
+        -0.31401199102401733,
+        0.0,
+        0.9991225004196167,
+        0.041884299367666245,
+        1.6212899684906006
+      ],
+      "bone": "Hull",
+      "parentTM": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "max_basis_error": 9.56784718397774e-08,
+      "position_error_m": 1.3889928593310378e-05,
+      "xml": {
+        "comment": "from hull",
+        "name": "shelleject01",
+        "position": "0.0,-0.314012,1.62129",
+        "usePartPos": "",
+        "useLocalPos": "0",
+        "direction": "-2.00536e-006,0.000418838,0.00999122",
+        "part": "hull",
+        "id": "",
+        "joint": ""
+      }
+    },
+    "TurretSmokeNsparks": {
+      "helper": "shelleject02",
+      "speed_range": [
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        0.9999361038208008,
+        -0.000488511985167861,
+        0.011294667609035969,
+        3.841705620288849e-09,
+        0.011305227875709534,
+        0.043208397924900055,
+        -0.9990020990371704,
+        -1.6689558029174805,
+        0.0,
+        0.9990659356117249,
+        0.043211158365011215,
+        1.0088982582092285
+      ],
+      "bone": "Turret",
+      "parentTM": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.001069946214556694
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.4339357018470764
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.529371738433838
+        ]
+      ],
+      "max_basis_error": 1.0674772904506469e-07,
+      "position_error_m": 3.8917159570799486e-05,
+      "xml": {
+        "comment": "from hull",
+        "name": "shelleject02",
+        "position": "0.00106995,-1.23502,2.53827",
+        "usePartPos": "",
+        "useLocalPos": "0",
+        "direction": "-4.88512e-006,0.000432084,0.00999066",
+        "part": "turret",
+        "id": "",
+        "joint": ""
+      }
+    }
+  },
+  "tracks": {
+    "Tracks": {
+      "layer": {
+        "name": "Tracks",
+        "mfxOverrideName": "vfx_Tracks_Medium_Tank",
+        "active": "1",
+        "minSpeed": "0.05",
+        "minSpeedSizeScale": "1",
+        "minSpeedCountScale": "1",
+        "minSpeedSpeedScale": "1",
+        "maxSpeed": "0.05",
+        "maxSpeedSizeScale": "1",
+        "maxSpeedCountScale": "1",
+        "maxSpeedSpeedScale": "1",
+        "minPower": "0",
+        "minPowerSizeScale": "1.6",
+        "minPowerCountScale": "1",
+        "minPowerSpeedScale": "1",
+        "maxPower": "0",
+        "maxPowerSizeScale": "1.6",
+        "maxPowerCountScale": "1",
+        "maxPowerSpeedScale": "1",
+        "minSlip": "0",
+        "maxSlip": "1"
+      },
+      "wheel": {
+        "value": "7",
+        "offset_x": "0",
+        "offset_y": "0",
+        "offset_z": "0"
+      },
+      "part": {
+        "class": "SubPartWheel",
+        "name": "wheel7",
+        "component": "leftTread",
+        "mass": "0"
+      },
+      "alignment": {
+        "alignGroundHeight": "0",
+        "maxHeightSizeScale": "1",
+        "maxHeightCountScale": "1",
+        "alignToWater": "0"
+      },
+      "axle": "6"
+    },
+    "Tracks2": {
+      "layer": {
+        "name": "Tracks2",
+        "mfxOverrideName": "vfx_Tracks_Medium_Tank",
+        "active": "1",
+        "minSpeed": "0.05",
+        "minSpeedSizeScale": "1",
+        "minSpeedCountScale": "1",
+        "minSpeedSpeedScale": "1",
+        "maxSpeed": "0.05",
+        "maxSpeedSizeScale": "1",
+        "maxSpeedCountScale": "1",
+        "maxSpeedSpeedScale": "1",
+        "minPower": "0",
+        "minPowerSizeScale": "1.6",
+        "minPowerCountScale": "1",
+        "minPowerSpeedScale": "1",
+        "maxPower": "0",
+        "maxPowerSizeScale": "1.6",
+        "maxPowerCountScale": "1",
+        "maxPowerSpeedScale": "1",
+        "minSlip": "0",
+        "maxSlip": "1"
+      },
+      "wheel": {
+        "value": "15",
+        "offset_x": "0",
+        "offset_y": "0",
+        "offset_z": "0"
+      },
+      "part": {
+        "class": "SubPartWheel",
+        "name": "wheel15",
+        "component": "rightTread",
+        "mass": "0"
+      },
+      "alignment": {
+        "alignGroundHeight": "0",
+        "maxHeightSizeScale": "1",
+        "maxHeightCountScale": "1",
+        "alignToWater": "0"
+      },
+      "axle": "6"
+    }
+  },
+  "materials": {
+    "tracks": {
+      "name": "materials/effects/particlesadvancedmats/fire/enginefire_dist_cl_newcode.mtl",
+      "sha256": "ba2ff78cc93ee72845e61705795ebd1bd928833ec1df8f37d120c91a6529bd2d",
+      "settings": {
+        "MtlFlags": "526336",
+        "Shader": "ParticlesAdvanced",
+        "GenMask": "94200220",
+        "StringGenMask": "",
+        "SurfaceType": "",
+        "MatTemplate": "",
+        "Diffuse": "1,1,1",
+        "Specular": "0,0,0",
+        "Emissive": "0,0,0",
+        "Shininess": "10",
+        "Opacity": "1",
+        "GlowAmount": "2",
+        "CloakAmount": "0",
+        "LayerAct": "1"
+      },
+      "params": {
+        "customCurveY_mapping": "6",
+        "DeformAmount": "0.28299999",
+        "customCurveX_mapping": "5",
+        "lowspecGlowMultiplier": "0.1",
+        "DeformAmount2": "0.134",
+        "deformScrollXspeed": "0.02",
+        "customCurveZ_mapping": "2",
+        "SoftParticlesScale": "0.60000002",
+        "globalColorMult": "1,1,1",
+        "GlobalIlluminationAmount": "1",
+        "deformScale2": "0.30000001",
+        "FresnelScale": "1",
+        "diffuseToGlowPow": "1.8",
+        "deformSafeZoneSize": "1",
+        "FresnelBias": "1",
+        "normalsMult": "1",
+        "DeformMidlevel": "0.236",
+        "customCurveW_mapping": "3",
+        "deformSecSpeedMult": "2.5",
+        "deformScale_XYblend": "0.5",
+        "deformScrollYspeed": "0.15000001",
+        "deformSafeZoneSoftness": "1",
+        "deformScale1": "0.059999999"
+      }
+    },
+    "fire": {
+      "name": "materials/effects/particlesadvancedmats/fire/smallfirepieces_newcode.mtl",
+      "sha256": "b9814a05a8b15a8595699d02681932d2c3d5ee7fdb61a011db06b7b82cba8c08",
+      "settings": {
+        "MtlFlags": "526336",
+        "Shader": "ParticlesAdvanced",
+        "GenMask": "94200220",
+        "StringGenMask": "%DEFORMATION%ANIM_EMIT%USE_DETAIL_MAP_DEFORMATION_ADVANCED%DEFORM_SCROLL_ANIM%DEFORMATION_RANDOM_OFFSET%REFACTURED",
+        "SurfaceType": "",
+        "MatTemplate": "",
+        "Diffuse": "1,1,1",
+        "Specular": "0,0,0",
+        "Emissive": "0,0,0",
+        "Shininess": "10",
+        "Opacity": "1",
+        "GlowAmount": "2",
+        "CloakAmount": "0",
+        "LayerAct": "1"
+      },
+      "params": {
+        "customCurveY_mapping": "6",
+        "DeformAmount": "0.12",
+        "customCurveX_mapping": "5",
+        "lowspecGlowMultiplier": "0.1",
+        "DeformAmount2": "0.079999998",
+        "deformScrollXspeed": "0.02",
+        "customCurveZ_mapping": "2",
+        "SoftParticlesScale": "0.60000002",
+        "globalColorMult": "1,1,1",
+        "GlobalIlluminationAmount": "1",
+        "deformScale2": "0.15000001",
+        "FresnelScale": "1",
+        "diffuseToGlowPow": "1.8",
+        "deformSafeZoneSize": "1",
+        "FresnelBias": "1",
+        "normalsMult": "1",
+        "DeformMidlevel": "0.1",
+        "customCurveW_mapping": "3",
+        "deformSecSpeedMult": "2.5",
+        "deformScale_XYblend": "0.5",
+        "deformScrollYspeed": "0.15000001",
+        "deformSafeZoneSoftness": "1",
+        "deformScale1": "0.039999999"
+      }
+    }
+  },
+  "textures": {
+    "tracks": "textures/effects/fire/trianglefire.dds",
+    "deform": "textures/effects/fire/firedeformnormals.dds",
+    "fire": "textures/effects/fire/firepieces.dds",
+    "sparks": "textures/oh_fx_sprites/sparks/fx_sparkbits_01.dds",
+    "glow": "textures/effects/fire/fireglow.dds"
+  },
+  "defaults": {
+    "Enabled": 1,
+    "SpawnIndirection": 0,
+    "Count": [
+      0.0,
+      0.0,
+      []
+    ],
+    "Continuous": 0,
+    "SpawnDelay": [
+      0.0,
+      0.0
+    ],
+    "EmitterLifeTime": [
+      0.0,
+      0.0
+    ],
+    "PulsePeriod": [
+      0.0,
+      0.0
+    ],
+    "ParticleLifeTime": [
+      0.0,
+      0.0,
+      []
+    ],
+    "RemainWhileVisible": 0,
+    "PositionOffset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "RandomOffset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "OffsetRoundness": 0.0,
+    "OffsetInnerFraction": 0.0,
+    "AttachType": 0,
+    "AttachForm": 0,
+    "FocusAngle": [
+      0.0,
+      0.0,
+      []
+    ],
+    "FocusAzimuth": [
+      0.0,
+      0.0,
+      []
+    ],
+    "FocusCameraDir": [
+      0.0,
+      0.0,
+      []
+    ],
+    "FocusGravityDir": 0,
+    "FocusRotatesEmitter": 0,
+    "EmitOffsetDir": 0,
+    "EmitAngle": [
+      0.0,
+      0.0,
+      []
+    ],
+    "Facing": 0,
+    "OrientToVelocity": 0,
+    "Curvature": 1.0,
+    "BlendType": 1,
+    "Texture": "",
+    "TextureTiling": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.0
+    ],
+    "Material": "",
+    "Tessellation": 0,
+    "OctagonalShape": 0,
+    "SoftParticle": 0,
+    "Geometry": "",
+    "GeometryInPieces": 0,
+    "NoOffset": 0,
+    "Alpha": [
+      1.0,
+      0.0,
+      [],
+      []
+    ],
+    "Color": [
+      [
+        255,
+        255,
+        255
+      ],
+      0,
+      [],
+      []
+    ],
+    "DiffuseLighting": 1.0,
+    "DiffuseBacklighting": 0.0,
+    "EmissiveLighting": 0.0,
+    "ReceiveShadows": 0,
+    "CastShadows": 0,
+    "NotAffectedByFog": 0,
+    "GlobalIllumination": 0,
+    "DiffuseCubemap": 0,
+    "SoundFXParam": [
+      1.0,
+      0.0,
+      []
+    ],
+    "SoundControlTime": 0,
+    "Size": [
+      1.0,
+      0.0,
+      [],
+      []
+    ],
+    "Aspect": [
+      1.0,
+      0.0,
+      [],
+      []
+    ],
+    "PivotX": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "PivotY": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "Stretch": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "ScaleX": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "TailLength": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "MinPixels": 0.0,
+    "Speed": [
+      0.0,
+      0.0,
+      []
+    ],
+    "InheritVelocity": 0.0,
+    "AirResistance": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "GravityScale": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "Acceleration": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Turbulence3DSpeed": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "TurbulenceSize": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "TurbulenceSpeed": [
+      0.0,
+      0.0,
+      [],
+      []
+    ],
+    "MoveRelEmitter": 0,
+    "BindEmitterToCamera": 0,
+    "SpaceLoop": 0,
+    "InitAngles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "RandomAngles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "RotationRate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "RandomRotationRate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "PhysicsType": 0,
+    "CollideTerrain": 0,
+    "CollideStaticObjects": 0,
+    "CollideDynamicObjects": 0,
+    "CollisionFraction": 255,
+    "CollisionCutoffDistance": 0.0,
+    "MaxCollisionEvents": 0,
+    "Bounciness": 0.0,
+    "DynamicFriction": 0.0,
+    "Thickness": 1.0,
+    "Density": 1000.0,
+    "ViewDistanceAdjust": 1.0,
+    "CameraMaxDistance": 0.0,
+    "CameraMinDistance": 0.0,
+    "CameraDistanceOffset": 0.0,
+    "SortOffset": 0.0,
+    "DrawNear": 0,
+    "DrawOnTop": 0,
+    "VisibleIndoors": 0,
+    "VisibleUnderwater": 0,
+    "ForceGeneration": 0,
+    "FillRateCost": 1.0,
+    "HeatScale": 0.0,
+    "SortQuality": 0,
+    "HalfRes": 0,
+    "ForceDeactivateHalfRes": 0,
+    "Streamable": 1,
+    "ForceDeactivateStreamable": 0,
+    "ConfigMin": 0,
+    "ConfigMax": 4,
+    "DX11": 0,
+    "Priority": 0,
+    "TankTrack": 0,
+    "ThirdPersonOnly": 0,
+    "FirstPersonOnly": 0,
+    "HideArtyView": 0,
+    "ProjectileFade": 0,
+    "BindEmitterToTopDownCamera": 0,
+    "DieWhenParentDies": 0,
+    "KillParticleWhenParentDies": 0,
+    "IsGatlingGun": 0,
+    "IsGatlingGunFireRate": 0,
+    "CanBeImmortal": 0,
+    "RenderTypeVisibility": 0,
+    "WindScale": 0.0,
+    "shader": [],
+    "clip": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "light": [
+      [
+        0.0,
+        0.0,
+        [],
+        []
+      ],
+      [
+        0.0,
+        0.0,
+        [],
+        []
+      ]
+    ],
+    "randomVec": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "nodes": [
+    {"node":"BurningTracks"},
+    {"node":"BurningTracks/0_fireTracksRoot"},
+    {"node":"BurningTracks/0_fireTracksRoot/0_fireFlames","Count":[35.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[1.6,0.25,[]],"OffsetRoundness":1.0,"AttachType":3,"AttachForm":2,"EmitAngle":[25.0,1.0,[]],"BlendType":2,"Material":"Materials/effects/ParticlesAdvancedMats/fire/enginefire_dist_CL_newCode","SoftParticle":1,"Alpha":[1.0,0.0,[],[[0,0,63,63],[25,255,0,0],[196,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":4.0,"Size":[0.55,0.42,[],[[0,255,47,47],[255,64]]],"Aspect":[0.814,0.35,[],[]],"PivotY":[-0.8,0.0,[],[]],"Stretch":[1.0,0.0,[],[]],"ScaleX":[2.0,0.0,[],[[127,128,-20,20],[255,209]]],"Speed":[0.0,0.3,[]],"AirResistance":[1.0,0.0,[],[]],"RandomAngles":[0.0,7.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[1.2999999523162842,0.25,[],[[0,0,0,0],[255,255]]],[1.2999999523162842,0.25,[],[[0,0,0,0],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,0.30000001192092896,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"tracks"},
+    {"node":"HullFire"},
+    {"node":"HullFire/0_root"},
+    {"node":"HullFire/0_root/0_fireBurster","Count":[2.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[4.0,0.0,[]],"PositionOffset":[1.4,0.0,0.0],"RandomOffset":[0.0,0.0,2.5999999],"Texture":"textures/effects/fire/firemask.tif","Alpha":[0.0,0.0,[],[]],"Size":[0.1,0.0,[],[]],"MoveRelEmitter":1},
+    {"node":"HullFire/0_root/0_fireBurster/0_smallPiecesFire","SpawnIndirection":1,"Count":[10.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[4.0,0.0],"ParticleLifeTime":[1.0,0.4,[]],"AttachType":3,"AttachForm":2,"EmitAngle":[10.0,1.0,[]],"BlendType":2,"TextureTiling":[1,1,0,3,0,0,0,0,0.0],"Material":"Materials/effects/ParticlesAdvancedMats/fire/smallFirePieces_newcode","SoftParticle":1,"Alpha":[1.0,0.0,[[72,255,63,63],[255,0]],[[0,0,63,63],[17,255,0,0],[98,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.4,0.5,[[0,255,36,-36],[12,110,0,0],[255,110]],[[0,139,28,28],[34,255,44,-44],[255,75]]],"Stretch":[0.0,0.5,[],[[0,0,-63,63],[69,255,-63,-63],[255,0]]],"Speed":[0.8,0.3,[[0,255,31,-31],[255,128]]],"InheritVelocity":0.8,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"RandomAngles":[0.0,5.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,1.0,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"fire"},
+    {"node":"HullFire/0_root/0_fireBurster/1_sparkCloudBurst","SpawnIndirection":1,"Count":[15.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[2.5,0.0],"ParticleLifeTime":[1.5,0.0,[]],"FocusAngle":[45.0,0.0,[]],"FocusAzimuth":[360.0,0.0,[[70,255,27,-18],[85,145,0,0],[166,110,5,-14],[196,52]]],"EmitAngle":[5.0,0.0,[]],"BlendType":2,"Texture":"textures/oh_fx_sprites/sparks/fx_sparkbits_01.tif","Alpha":[1.0,0.0,[[27,255,63,-63],[55,0,-63,63],[82,255,63,63],[255,0]],[[0,255,63,-63],[255,0]]],"Color":[[255,255,255],0,[],[[12,255,179,28,0,36,5,0,-29,-4],[83,255,34,6,47,0,0,-47,-6,0],[251,63,7,2]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.4,0.35,[[72,255,31,-31],[255,128]],[[0,0,28,28],[56,185,0,17],[255,255]]],"Stretch":[0.25,0.0,[],[]],"Speed":[0.65,0.0,[[85,255,33,-33],[255,122]]],"InheritVelocity":0.2,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"Turbulence3DSpeed":[0.0,0.6,[],[[0,255,63,-63],[255,0]]],"RandomAngles":[0.0,360.0,0.0],"slot":"sparks"},
+    {"node":"HullFire/0_root/0_fireBurster/2_barelyVisibleGlow","SpawnIndirection":1,"Count":[1.0,0.0,[]],"ParticleLifeTime":[1.3,0.0,[]],"BlendType":2,"Texture":"textures/effects/fire/fireglow.tif","SoftParticle":1,"Alpha":[0.3,0.0,[],[[0,255,0,0],[255,0]]],"Color":[[255,255,255],0,[],[[0,255,227,116,4,42,26,0,-28,-23],[24,238,58,11,8,0,0,-12,-13,-2],[255,186,3,0]]],"DiffuseLighting":0.0,"EmissiveLighting":1.0,"Size":[0.4,0.0,[],[[0,133,30,30],[22,255,18,-18],[60,180,-17,17],[101,249,12,-12],[143,197,-14,14],[191,255,14,-14],[255,197]]],"MoveRelEmitter":1,"RandomAngles":[0.0,360.0,0.0],"slot":"glow"},
+    {"node":"HullFire/0_root/1_fireBurster1","Count":[2.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[4.0,0.0,[]],"PositionOffset":[-1.4,0.0,0.0],"RandomOffset":[0.0,0.0,2.5999999],"Texture":"textures/effects/fire/firemask.tif","Alpha":[0.0,0.0,[],[]],"Size":[0.1,0.0,[],[]],"MoveRelEmitter":1},
+    {"node":"HullFire/0_root/1_fireBurster1/0_smallPiecesFire","SpawnIndirection":1,"Count":[10.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[4.0,0.0],"ParticleLifeTime":[1.0,0.4,[]],"AttachType":3,"AttachForm":2,"EmitAngle":[10.0,1.0,[]],"BlendType":2,"TextureTiling":[1,1,0,3,0,0,0,0,0.0],"Material":"Materials/effects/ParticlesAdvancedMats/fire/smallFirePieces_newcode","SoftParticle":1,"Alpha":[1.0,0.0,[[72,255,63,63],[255,0]],[[0,0,63,63],[17,255,0,0],[98,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.4,0.5,[[0,255,36,-36],[12,110,0,0],[255,110]],[[0,139,28,28],[34,255,44,-44],[255,75]]],"Stretch":[0.0,0.5,[],[[0,0,-63,63],[69,255,-63,-63],[255,0]]],"Speed":[0.8,0.3,[[0,255,31,-31],[255,128]]],"InheritVelocity":0.8,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"RandomAngles":[0.0,5.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,1.0,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"fire"},
+    {"node":"HullFire/0_root/1_fireBurster1/1_sparkCloudBurst","SpawnIndirection":1,"Count":[15.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[2.5,0.0],"ParticleLifeTime":[1.5,0.0,[]],"FocusAngle":[45.0,0.0,[]],"FocusAzimuth":[360.0,0.0,[[70,255,27,-18],[85,145,0,0],[166,110,5,-14],[196,52]]],"EmitAngle":[5.0,0.0,[]],"BlendType":2,"Texture":"textures/oh_fx_sprites/sparks/fx_sparkbits_01.tif","Alpha":[1.0,0.0,[[27,255,63,-63],[55,0,-63,63],[82,255,63,63],[255,0]],[[0,255,63,-63],[255,0]]],"Color":[[255,255,255],0,[],[[12,255,179,28,0,36,5,0,-29,-4],[83,255,34,6,47,0,0,-47,-6,0],[251,63,7,2]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.4,0.35,[[72,255,31,-31],[255,128]],[[0,0,28,28],[56,185,0,17],[255,255]]],"Stretch":[0.25,0.0,[],[]],"Speed":[0.65,0.0,[[85,255,33,-33],[255,122]]],"InheritVelocity":0.2,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"Turbulence3DSpeed":[0.0,0.6,[],[[0,255,63,-63],[255,0]]],"RandomAngles":[0.0,360.0,0.0],"slot":"sparks"},
+    {"node":"HullFire/0_root/1_fireBurster1/2_barelyVisibleGlow","SpawnIndirection":1,"Count":[1.0,0.0,[]],"ParticleLifeTime":[1.3,0.0,[]],"BlendType":2,"Texture":"textures/effects/fire/fireglow.tif","SoftParticle":1,"Alpha":[0.3,0.0,[],[[0,255,0,0],[255,0]]],"Color":[[255,255,255],0,[],[[0,255,227,116,4,42,26,0,-28,-23],[24,238,58,11,8,0,0,-12,-13,-2],[255,186,3,0]]],"DiffuseLighting":0.0,"EmissiveLighting":1.0,"Size":[0.4,0.0,[],[[0,133,30,30],[22,255,18,-18],[60,180,-17,17],[101,249,12,-12],[143,197,-14,14],[191,255,14,-14],[255,197]]],"MoveRelEmitter":1,"RandomAngles":[0.0,360.0,0.0],"slot":"glow"},
+    {"node":"TurretFire"},
+    {"node":"TurretFire/0_root"},
+    {"node":"TurretFire/0_root/0_areaSpawner"},
+    {"node":"TurretFire/0_root/1_fireBurster","Count":[2.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[3.0,0.3,[]],"PositionOffset":[0.15,0.0,-1.5],"RandomOffset":[0.4,0.0,1.0],"Facing":2,"Texture":"textures/effects/fire/firemask.tif","Alpha":[0.0,0.0,[],[]],"EmissiveLighting":100.0,"Size":[0.1,0.0,[],[]],"MoveRelEmitter":1,"InitAngles":[30.0,0.0,0.0]},
+    {"node":"TurretFire/0_root/1_fireBurster/0_smallPiecesFire","SpawnIndirection":1,"Count":[15.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[4.0,0.0],"ParticleLifeTime":[1.0,0.4,[]],"AttachType":3,"AttachForm":2,"EmitAngle":[10.0,1.0,[]],"BlendType":2,"TextureTiling":[1,1,0,3,0,0,0,0,0.0],"Material":"Materials/effects/ParticlesAdvancedMats/fire/smallFirePieces_newcode","SoftParticle":1,"Alpha":[1.0,0.0,[[72,255,63,63],[255,0]],[[0,0,63,63],[17,255,0,0],[98,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.6,0.5,[[0,255,36,-36],[12,110,0,0],[255,110]],[[0,139,28,28],[34,255,44,-44],[255,75]]],"Stretch":[0.0,0.5,[],[[0,0,-63,63],[62,255,63,-63],[255,0]]],"Speed":[1.6,0.3,[[0,255,31,-31],[255,128]]],"InheritVelocity":0.8,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"RandomAngles":[0.0,5.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,1.0,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"fire"},
+    {"node":"TurretFire/0_root/1_fireBurster/1_sparkCloudBurst","SpawnIndirection":1,"Count":[25.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[2.5,0.0],"ParticleLifeTime":[1.5,0.0,[]],"FocusAngle":[45.0,0.0,[]],"FocusAzimuth":[360.0,0.0,[[70,255,27,-18],[85,145,0,0],[166,110,5,-14],[196,52]]],"EmitAngle":[5.0,0.0,[]],"BlendType":2,"Texture":"textures/oh_fx_sprites/sparks/fx_sparkbits_01.tif","Alpha":[1.0,0.0,[[27,255,63,-63],[55,0,-63,63],[82,255,63,63],[255,0]],[[0,255,63,-63],[255,0]]],"Color":[[255,255,255],0,[],[[12,255,179,28,0,36,5,0,-29,-4],[83,255,34,6,47,0,0,-47,-6,0],[251,63,7,2]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.6,0.35,[[72,255,31,-31],[255,128]],[[0,0,28,28],[56,185,0,17],[255,255]]],"Stretch":[0.25,0.0,[],[]],"Speed":[1.15,0.0,[[85,255,33,-33],[255,122]]],"InheritVelocity":0.2,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"Turbulence3DSpeed":[0.0,0.6,[],[[0,255,63,-63],[255,0]]],"RandomAngles":[0.0,360.0,0.0],"slot":"sparks"},
+    {"node":"TurretFire/0_root/1_fireBurster/2_barelyVisibleGlow","SpawnIndirection":1,"Count":[1.0,0.0,[]],"ParticleLifeTime":[1.3,0.0,[]],"BlendType":2,"Texture":"textures/effects/fire/fireglow.tif","SoftParticle":1,"Alpha":[0.3,0.0,[],[[0,255,0,0],[255,0]]],"Color":[[255,255,255],0,[],[[0,255,227,116,4,42,26,0,-28,-23],[24,238,58,11,8,0,0,-12,-13,-2],[255,186,3,0]]],"DiffuseLighting":0.0,"EmissiveLighting":1.0,"Size":[0.6,0.0,[],[[0,133,30,30],[22,255,18,-18],[60,180,-17,17],[101,249,12,-12],[143,197,-14,14],[191,255,14,-14],[255,197]]],"MoveRelEmitter":1,"RandomAngles":[0.0,360.0,0.0],"slot":"glow"},
+    {"node":"TurretFire/0_root/2_sustainedFireDistributor","Count":[4.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[3.5,0.35,[]],"PositionOffset":[0.15,0.0,-1.5],"RandomOffset":[0.4,0.0,1.0],"OffsetRoundness":0.153,"OffsetInnerFraction":0.413,"Texture":"textures/effects/fire/firemask.tif","Alpha":[0.0,0.0,[],[]],"Size":[0.1,0.0,[],[]],"MoveRelEmitter":1},
+    {"node":"TurretFire/0_root/2_sustainedFireDistributor/0_smallPiecesFire","SpawnIndirection":1,"Count":[15.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[8.0,0.3],"ParticleLifeTime":[1.0,0.4,[]],"AttachType":3,"AttachForm":2,"EmitAngle":[10.0,1.0,[]],"BlendType":2,"TextureTiling":[1,1,0,3,0,0,0,0,0.0],"Material":"Materials/effects/ParticlesAdvancedMats/fire/smallFirePieces_newcode","SoftParticle":1,"Alpha":[1.0,0.0,[[217,255,63,63],[255,0]],[[0,0,63,63],[17,255,0,0],[98,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":15.0,"Size":[0.3,0.5,[],[[0,139,28,28],[34,255,44,-44],[255,75]]],"Stretch":[0.0,0.5,[],[[0,0,-63,63],[62,255,63,-63],[255,0]]],"Speed":[1.6,0.3,[]],"InheritVelocity":0.8,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"RandomAngles":[0.0,5.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,1.0,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"fire"},
+    {"node":"TurretFire/0_root/3_smallPiecesFire","Count":[35.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[1.0,0.4,[]],"PositionOffset":[0.15,0.0,-1.5],"RandomOffset":[0.4,0.0,1.0],"AttachType":3,"AttachForm":2,"EmitAngle":[10.0,1.0,[]],"BlendType":2,"TextureTiling":[1,1,0,3,0,0,0,0,0.0],"Material":"Materials/effects/ParticlesAdvancedMats/fire/smallFirePieces_newcode","SoftParticle":1,"Alpha":[1.0,0.0,[[217,255,63,63],[255,0]],[[0,0,63,63],[17,255,0,0],[98,255,63,63],[255,0]]],"Color":[[255,255,255],0,[],[[4,251,145,23,0,8,-2,0,0,2],[62,255,109,33,46,17,7,-46,-26,-7],[245,70,4,4]]],"DiffuseLighting":0.0,"EmissiveLighting":15.0,"Size":[0.3,0.5,[],[[0,139,28,28],[34,255,44,-44],[255,75]]],"Aspect":[1.2,0.0,[],[]],"Stretch":[0.0,0.5,[],[[0,0,-63,63],[59,255,63,-63],[255,0]]],"Speed":[0.9,0.3,[]],"InheritVelocity":0.8,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"RandomAngles":[0.0,5.0,0.0],"SortOffset":0.1,"ForceDeactivateHalfRes":1,"Priority":2,"DieWhenParentDies":1,"CanBeImmortal":1,"shader":[[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[0.30000001192092896,0.10000000149011612,[],[[0,0,63,63],[255,255]]],[1.0,0.25,[],[[0,0,63,63],[255,255]]],[1.0,0.0,[],[[0,0,63,63],[81,255,0,0],[143,255,63,63],[255,0]]]],"clip":[0.0,1.0,1.0,0.0,1.0,1.0],"randomVec":[-5.0,5.0,-5.0,5.0,-5.0,5.0,-5.0,5.0],"slot":"fire"},
+    {"node":"TurretSmokeNsparks"},
+    {"node":"TurretSmokeNsparks/0_root"},
+    {"node":"TurretSmokeNsparks/0_root/0_sparkCloudBurst","Count":[20.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[1.2,0.0,[]],"PositionOffset":[0.0,0.0,-1.0],"RandomOffset":[0.5,0.0,1.2],"EmitAngle":[25.0,0.0,[]],"BlendType":2,"Texture":"textures/oh_fx_sprites/sparks/fx_sparkbits_01.tif","Alpha":[1.0,0.0,[],[[0,255,63,-63],[255,0]]],"Color":[[255,255,255],0,[],[[12,255,179,28,0,36,5,0,-29,-4],[83,255,34,6,47,0,0,-47,-6,0],[251,63,7,2]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.4,0.35,[],[[0,0,63,63],[255,255]]],"Stretch":[0.25,0.0,[],[]],"Speed":[0.9,0.0,[]],"InheritVelocity":0.2,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"Turbulence3DSpeed":[0.0,0.6,[],[[0,255,63,-63],[255,0]]],"RandomAngles":[0.0,360.0,0.0],"slot":"sparks"},
+    {"node":"TurretSmokeNsparks/0_root/1_fireBurster","Count":[2.0,0.0,[]],"Continuous":1,"ParticleLifeTime":[4.0,0.0,[]],"PositionOffset":[0.15,0.0,-1.5],"RandomOffset":[0.4,0.0,1.0],"Facing":2,"Texture":"textures/effects/fire/firemask.tif","Alpha":[0.0,0.0,[],[]],"EmissiveLighting":100.0,"Size":[0.1,0.0,[],[]],"MoveRelEmitter":1,"InitAngles":[30.0,0.0,0.0]},
+    {"node":"TurretSmokeNsparks/0_root/1_fireBurster/0_sparkCloudBurst","SpawnIndirection":1,"Count":[25.0,0.0,[]],"Continuous":1,"EmitterLifeTime":[2.5,0.0],"ParticleLifeTime":[1.5,0.0,[]],"FocusAngle":[45.0,0.0,[]],"FocusAzimuth":[360.0,0.0,[[70,255,27,-18],[85,145,0,0],[166,110,5,-14],[196,52]]],"EmitAngle":[5.0,0.0,[]],"BlendType":2,"Texture":"textures/oh_fx_sprites/sparks/fx_sparkbits_01.tif","Alpha":[1.0,0.0,[[27,255,63,-63],[55,0,-63,63],[82,255,63,63],[255,0]],[[0,255,63,-63],[255,0]]],"Color":[[255,255,255],0,[],[[12,255,179,28,0,36,5,0,-29,-4],[83,255,34,6,47,0,0,-47,-6,0],[251,63,7,2]]],"DiffuseLighting":0.0,"EmissiveLighting":25.0,"Size":[0.6,0.35,[[72,255,31,-31],[255,128]],[[0,0,28,28],[56,185,0,17],[255,255]]],"Stretch":[0.25,0.0,[],[]],"Speed":[1.15,0.0,[[85,255,33,-33],[255,122]]],"InheritVelocity":0.2,"AirResistance":[1.0,0.0,[],[]],"Acceleration":[0.2,0.48,0.0],"Turbulence3DSpeed":[0.0,0.6,[],[[0,255,63,-63],[255,0]]],"RandomAngles":[0.0,360.0,0.0],"slot":"sparks"}
+  ]
+}
