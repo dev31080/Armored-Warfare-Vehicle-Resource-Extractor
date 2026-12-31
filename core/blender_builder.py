@@ -325,6 +325,65 @@ class BlenderBuilder:
 # Blender headless builder implementation (only runs inside Blender Python)
 # ---------------------------------------------------------------------------
 
+def _freeze_code(rig_name: str) -> str:
+    return (
+        'import bpy\n'
+        'from pathlib import Path\n'
+        'from mathutils import Matrix\n'
+        f'rig = bpy.data.objects.get("{rig_name}")\n'
+        'if bpy.context.object and bpy.context.object.mode != "OBJECT":\n'
+        '    bpy.ops.object.mode_set(mode="OBJECT")\n'
+        'deps = bpy.context.evaluated_depsgraph_get()\n'
+        'prepared = []\n'
+        'for o in list(bpy.data.objects):\n'
+        '    if o.type == "MESH" and "source_asset" in o:\n'
+        '        ev = o.evaluated_get(deps)\n'
+        '        me = bpy.data.meshes.new_from_object(ev, preserve_all_data_layers=True, depsgraph=deps)\n'
+        '        me.transform(ev.matrix_world)\n'
+        '        prepared.append((o, me))\n'
+        'for mat in bpy.data.materials:\n'
+        '    if mat.use_nodes and mat.node_tree.animation_data:\n'
+        '        for fc in list(mat.node_tree.animation_data.drivers):\n'
+        '            path, idx = fc.data_path, fc.array_index\n'
+        '            value = mat.node_tree.path_resolve(path)[idx]\n'
+        '            mat.node_tree.driver_remove(path, idx)\n'
+        '            mat.node_tree.path_resolve(path)[idx] = value\n'
+        'world = bpy.context.scene.world\n'
+        'if world and world.animation_data:\n'
+        '    for fc in list(world.animation_data.drivers):\n'
+        '        path, idx = fc.data_path, fc.array_index\n'
+        '        if path.startswith((\'["Vehicle_Deform_\', \'["Electra_Deform_\', \'["SkinFX_Deform_\')):\n'
+        '            world.driver_remove(path)\n'
+        '            if path[2:-2] in world:\n'
+        '                del world[path[2:-2]]\n'
+        '        elif path.startswith(\'["FX_UV_\'):\n'
+        '            value = world.path_resolve(path)[idx]\n'
+        '            world.driver_remove(path, idx)\n'
+        '            world.path_resolve(path)[idx] = value\n'
+        'for o, me in prepared:\n'
+        '    o.parent = None\n'
+        '    if o.animation_data:\n'
+        '        for fc in list(o.animation_data.drivers):\n'
+        '            if fc.data_path == \'modifiers["Unified source skin"].show_viewport\':\n'
+        '                o.driver_remove(fc.data_path)\n'
+        '    o.modifiers.clear()\n'
+        '    o.constraints.clear()\n'
+        '    o.data = me\n'
+        '    o.matrix_world = Matrix.Identity(4)\n'
+        '    o.vertex_groups.clear()\n'
+        'if rig:\n'
+        '    bpy.data.objects.remove(rig, do_unlink=True)\n'
+        'if bpy.data.filepath:\n'
+        '    p = Path(bpy.data.filepath)\n'
+        '    target = p.with_name(p.stem + "_Frozen.blend")\n'
+        '    i = 1\n'
+        '    while target.exists():\n'
+        '        target = p.with_name(p.stem + f"_Frozen_{i}.blend")\n'
+        '        i += 1\n'
+        '    bpy.ops.wm.save_as_mainfile(filepath=str(target))\n'
+    )
+
+
 def _fx_module(name):
     # Blender launches this file as a script, outside the backend package.
     import importlib.util
@@ -1660,54 +1719,7 @@ def _blender_main(manifest_path: Path) -> None:
             )
 
         # Embed generic Freeze_Pose.py script into the .blend file.
-        freeze_code = (
-            'import bpy\n'
-            'from pathlib import Path\n'
-            'from mathutils import Matrix\n'
-            f'rig = bpy.data.objects.get("{rig_name}")\n'
-            'if bpy.context.object and bpy.context.object.mode != "OBJECT":\n'
-            '    bpy.ops.object.mode_set(mode="OBJECT")\n'
-            'deps = bpy.context.evaluated_depsgraph_get()\n'
-            'prepared = []\n'
-            'for o in list(bpy.data.objects):\n'
-            '    if o.type == "MESH" and "source_asset" in o:\n'
-            '        ev = o.evaluated_get(deps)\n'
-            '        me = bpy.data.meshes.new_from_object(ev, preserve_all_data_layers=True, depsgraph=deps)\n'
-            '        me.transform(ev.matrix_world)\n'
-            '        prepared.append((o, me))\n'
-            'for mat in bpy.data.materials:\n'
-            '    if mat.use_nodes and mat.node_tree.animation_data:\n'
-            '        for fc in list(mat.node_tree.animation_data.drivers):\n'
-            '            path, idx = fc.data_path, fc.array_index\n'
-            '            value = mat.node_tree.path_resolve(path)[idx]\n'
-            '            mat.node_tree.driver_remove(path, idx)\n'
-            '            mat.node_tree.path_resolve(path)[idx] = value\n'
-            'world = bpy.context.scene.world\n'
-            'if world and world.animation_data:\n'
-            '    for fc in list(world.animation_data.drivers):\n'
-            '        path, idx = fc.data_path, fc.array_index\n'
-            '        if path.startswith(\'["FX_UV_\'):\n'
-            '            value = world.path_resolve(path)[idx]\n'
-            '            world.driver_remove(path, idx)\n'
-            '            world.path_resolve(path)[idx] = value\n'
-            'for o, me in prepared:\n'
-            '    o.parent = None\n'
-            '    o.modifiers.clear()\n'
-            '    o.constraints.clear()\n'
-            '    o.data = me\n'
-            '    o.matrix_world = Matrix.Identity(4)\n'
-            '    o.vertex_groups.clear()\n'
-            'if rig:\n'
-            '    bpy.data.objects.remove(rig, do_unlink=True)\n'
-            'if bpy.data.filepath:\n'
-            '    p = Path(bpy.data.filepath)\n'
-            '    target = p.with_name(p.stem + "_Frozen.blend")\n'
-            '    i = 1\n'
-            '    while target.exists():\n'
-            '        target = p.with_name(p.stem + f"_Frozen_{i}.blend")\n'
-            '        i += 1\n'
-            '    bpy.ops.wm.save_as_mainfile(filepath=str(target))\n'
-        )
+        freeze_code = _freeze_code(rig_name)
         txt = bpy.data.texts.get("Freeze_Pose.py") or bpy.data.texts.new("Freeze_Pose.py")
         txt.clear()
         txt.write(freeze_code)
@@ -3704,8 +3716,12 @@ def _blender_main(manifest_path: Path) -> None:
         _skin_fx(rig_obj, manifest["electra"], load_image, warnings, _action_fcurves, electra=True)
     if vagabond and rig_obj and add_nla:
         _skin_fx(rig_obj, manifest["vagabond"], load_image, warnings, _action_fcurves, vagabond=True)
-    if rig_obj and add_nla and (hellbeast or obsidian or vagabond):
-        _fx_module("electra")._preview_deformation(rig_obj, prefix="SkinFX")
+    # Mechanical tracks invalidate every Armature modifier on a rig, even
+    # when a mesh is attached to a single stationary bone. Electra's build
+    # already configures the same optimization on its own clock.
+    if mode == "intact" and rig_obj and add_nla and not electra:
+        prefix = "SkinFX" if hellbeast or obsidian or vagabond else "Vehicle"
+        _fx_module("electra")._preview_deformation(rig_obj, prefix=prefix)
     save_and_validate(rig_obj, mat_specs)
 
 
